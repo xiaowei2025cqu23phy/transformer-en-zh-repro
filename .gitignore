@@ -30,27 +30,27 @@ desktop.ini
 **/.chart-data-*/
 **/.validation/
 
-# Local-only duplicate of the delivery archive (33 .pt weights are in Git LFS)
-/v2/deliverables/*.zip
-/v2/deliverables/*.zip.sha256
+# Local-only delivery archives (the 33 .pt weights are tracked as ordinary Git files)
+/deliverables/*.zip
+/deliverables/*.zip.sha256
 
 # Local historical archive if recreated inside the workspace
 /_local_archive/
 
-# Presentation and slide-derived material is kept local-only (school template/branding)
-/v2/deliverables/*.pptx
-/v2/deliverables/*.pdf
-/v2/artifacts/v5_slides/
-/v2/artifacts/v5_slides.jpg
-/v2/artifacts/v5_content.json
-/v2/artifacts/v5_checks.json
-/v2/artifacts/render_review.json
-/v2/artifacts/SHA256SUMS.txt
-/v2/PPT_V5_QA.md
-/v2/QA.md
-/v2/deck_v5/
-/v2/build_v5.ps1
-/v2/check_slides_v5.py
-/v2/manifest.py
-/v2/check_delivery.py
-/v2/package_delivery.py
+# Presentation / slide-derived material stays local-only (school template and branding)
+/deliverables/*.pptx
+/deliverables/*.pdf
+/artifacts/v5_slides/
+/artifacts/v5_slides.jpg
+/artifacts/v5_content.json
+/artifacts/v5_checks.json
+/artifacts/render_review.json
+/artifacts/SHA256SUMS.txt
+/PPT_V5_QA.md
+/QA.md
+/deck_v5/
+/build_v5.ps1
+/check_slides_v5.py
+/manifest.py
+/check_delivery.py
+/package_delivery.py

@@ -6,10 +6,10 @@ GitHub：<https://github.com/xiaowei2025cqu23phy/transformer-en-zh-repro>
 
 ## 仓库内容
 
-- [完整实验报告](v2/report.md) · [三种子复核](v2/paper_checks/results.md) · [句法探针报告](v2/syntax_probe/report.md)
-- [33 份权重索引](v2/artifacts/checkpoints.csv)
+- [完整实验报告](report.md) · [三种子复核](paper_checks/results.md) · [句法探针报告](syntax_probe/report.md)
+- [33 份权重索引](artifacts/checkpoints.csv)
 - [关键代码导读 Notebook](notebooks/关键代码导读.ipynb)
-- 训练数据、训练/评测源码、33 份权重、训练日志、逐句预测与核验记录全部在 `v2/`
+- 训练数据、训练/评测源码、33 份权重、训练日志、逐句预测与核验记录全部在仓库根目录
 
 > **研究汇报 PPT/PDF、逐页预览和演示稿构建材料含学校模板与版式信息，已按用户要求从公开仓库和 Git 历史中移除，只在本地保留，不随 GitHub 分发。** 本仓库只包含训练、数据、日志、权重和实验报告。
 
@@ -30,29 +30,27 @@ GitHub：<https://github.com/xiaowei2025cqu23phy/transformer-en-zh-repro>
 
 ```text
 .
-├─ README.md / LICENSE / requirements.txt / .gitignore
+├─ README.md / REPRODUCE.md / LICENSE / requirements.txt / .gitignore
 ├─ notebooks/关键代码导读.ipynb       # 只读、CPU 可跑的关键代码讲解
-└─ v2/
-   ├─ data/                            # 原始语料、拆分、词表、tokenizer、许可与审计
-   ├─ network.py corpus.py scoring.py  # 手写 Transformer、数据分组、字符级 BLEU
-   ├─ nmt_experiment.py final_eval.py  # 训练/选模/锁定/测试
-   ├─ classics/                        # GRU、CNN 与共同训练/评测源码、权重、日志
-   ├─ appendix/                        # 三项首轮开发集消融（源码与最佳权重）
-   ├─ paper_checks/                    # 11 种设置 × 3 种子复核，含 26 份新增权重
-   ├─ runs/                            # 主实验两组权重、配置、日志、逐句预测
-   ├─ syntax_probe/                    # 真实权重注意力探针：脚本、权重 JSON、图、报告
-   ├─ artifacts/                       # 实验指标、图、权重清单与审计 JSON
-   ├─ checks/                          # 数据、训练、锁定、测试记录
-   ├─ report.md / README.md
-   ├─ deliverables/译例署名.md          # 译例的 Tatoeba 署名与许可
-   └─ training_source_snapshot/        # 从训练远端取回的源码字节快照
+├─ network.py / corpus.py / scoring.py # 手写 Transformer、数据分组、字符级 BLEU
+├─ nmt_experiment.py / final_eval.py   # 训练/选模/锁定/测试
+├─ remote.sh / transfer.py             # NPU 上训练与结果回传
+├─ report.md                           # 完整实验报告
+├─ data/                               # 原始语料、拆分、词表、许可与审计
+├─ runs/                               # 主实验权重、配置、日志、逐句预测
+├─ classics/                           # GRU/CNN 源码、权重、日志
+├─ appendix/                           # 首轮三项开发集消融
+├─ paper_checks/                       # 11 种设置 × 3 种子复核
+├─ syntax_probe/                       # 8 组真实权重注意力探针
+├─ artifacts/ / checks/                # 指标、图、哈希和验证记录
+└─ deliverables/译例署名.md            # 本地演示材料被忽略；仅署名文件入库
 ```
 
-主训练源码读 [`v2/network.py`](v2/network.py)、[`v2/nmt_experiment.py`](v2/nmt_experiment.py)、[`v2/final_eval.py`](v2/final_eval.py)；经典对照读 [`v2/classics/gru.py`](v2/classics/gru.py)、[`v2/classics/cnn.py`](v2/classics/cnn.py)；句法探针读 [`v2/syntax_probe/run_probe.py`](v2/syntax_probe/run_probe.py)。
+主训练源码读 [`network.py`](network.py)、[`nmt_experiment.py`](nmt_experiment.py)、[`final_eval.py`](final_eval.py)；经典对照读 [`classics/gru.py`](classics/gru.py)、[`classics/cnn.py`](classics/cnn.py)；句法探针读 [`syntax_probe/run_probe.py`](syntax_probe/run_probe.py)。
 
 ## 数据
 
-全部在 [`v2/data/`](v2/data/SOURCE.md)，来源 <https://www.manythings.org/anki/cmn-eng.zip>。
+全部在 [`data/`](data/SOURCE.md)，来源 <https://www.manythings.org/anki/cmn-eng.zip>。
 
 - 原始 **32,028 对**英中短句，30,193 个不同英文组；逐行 CC-BY 2.0 (France)，署名 Tatoeba。中文由 OpenCC `t2s` 转简并去掉空白，保留标点与原始署名。
 - 按规范化英文的 SHA-256 对 10 取余分组，同一英文的不同译文始终在同一集合；指定例句 `Where is your dog?` 整组留作测试。
@@ -64,11 +62,11 @@ GitHub：<https://github.com/xiaowei2025cqu23phy/transformer-en-zh-repro>
 - 手写 Post-LN Transformer：2 层编码器 + 2 层解码器，d_model=256，4 头 ×64 维，FFN=1,024，dropout 0.1，固定正弦位置编码，目标嵌入与输出投影共享；**5,370,368** 参数。
 - 单张 Ascend 910B3、FP32、batch≤128，每轮 200 步，30 轮 6,000 步；Adam β=(0.9, 0.98)、ε=1e-9、峰值学习率 0.0012、预热 600 步、梯度裁剪 1.0、标签平滑 0.1。
 - 每轮在全量开发集评测，按未舍入字符级 BLEU 选最佳轮；锁定权重/配置/词表/脚本哈希后才部署测试数据，每组正式测试推理一次。测试束宽 4、长度惩罚 0.8、最多 48 步。
-- GRU 为 2 层双向 + 2 层带注意力的单向循环解码（5,169,152 参数）；CNN 为 4 层门控一维卷积编码 + 4 层因果卷积解码、逐层交叉注意力（5,364,224 参数）。二者与 Transformer 共用数据、词表、训练步数、按 dev 选模、束搜索和 BLEU。训练源码在 `v2/classics/`。
-- 11 种设置的复核只在开发集进行：种子 2026/42/7，各取前 18 轮最高分，同种子配对；26 组新训练，7 条已有曲线复用，共 33 条。源码在 `v2/paper_checks/`。
+- GRU 为 2 层双向 + 2 层带注意力的单向循环解码（5,169,152 参数）；CNN 为 4 层门控一维卷积编码 + 4 层因果卷积解码、逐层交叉注意力（5,364,224 参数）。二者与 Transformer 共用数据、词表、训练步数、按 dev 选模、束搜索和 BLEU。训练源码在 `classics/`。
+- 11 种设置的复核只在开发集进行：种子 2026/42/7，各取前 18 轮最高分，同种子配对；26 组新训练，7 条已有曲线复用，共 33 条。源码在 `paper_checks/`。
 - 句法探针使用锁定的完整 Transformer 权重，在 CPU 上沿实际束搜索路径取每步、每头交叉注意力，8 组定向观察；只作描述性证据，不估计总体句法准确率。
 
-从头在 NPU 上运行的方法见 [`v2/README.md`](v2/README.md)。本地 CPU 只用于轻量校验和单句推理，不用于训练。远程环境记录在 [`v2/runs/完整/env.json`](v2/runs/完整/env.json)。
+从头在 NPU 上运行的方法见 [`REPRODUCE.md`](REPRODUCE.md)。本地 CPU 只用于轻量校验和单句推理，不用于训练。远程环境记录在 [`runs/完整/env.json`](runs/完整/env.json)。
 
 ## 环境与只读核验
 
@@ -78,7 +76,6 @@ cd transformer-en-zh-repro
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-cd v2
 python audit_results.py --check
 python audit_classics.py --check
 python audit_paper.py --check
@@ -88,19 +85,19 @@ python audit_paper.py --check
 
 ## 权重
 
-33 份最佳权重（2 主实验 + 2 经典模型 + 3 首轮消融 + 26 追加复核/消融）共 **690,274,384 字节**，以普通 Git 文件提交在 `v2/**/best.pt`（每份约 20–21 MB，低于 GitHub 单文件 100 MB 限制）。直接 `git clone` 即可取得权重，不依赖 Git LFS。
+33 份最佳权重（2 主实验 + 2 经典模型 + 3 首轮消融 + 26 追加复核/消融）共 **690,274,384 字节**，以普通 Git 文件提交在 `**/best.pt`（每份约 20–21 MB，低于 GitHub 单文件 100 MB 限制）。直接 `git clone` 即可取得权重，不依赖 Git LFS。
 
-四份正式权重（路径相对 `v2/`）：
+四份正式权重（路径相对仓库根目录）：
 
 - `runs/完整/best.pt`（5,370,368 参数，第 26 轮，dev BLEU 39.00）
 - `runs/去位置编码/best.pt`（同参数，第 30 轮，dev 36.99）
 - `classics/runs/GRU/best.pt`（5,169,152 参数，第 27 轮，dev 40.55）
 - `classics/runs/CNN/best.pt`（5,364,224 参数，第 29 轮，dev 40.83）
 
-33 份的完整路径、字节数与 SHA-256 见 [`v2/artifacts/checkpoints.csv`](v2/artifacts/checkpoints.csv)。仓库不包含本地重复 ZIP 和演示材料。
+33 份的完整路径、字节数与 SHA-256 见 [`artifacts/checkpoints.csv`](artifacts/checkpoints.csv)。仓库不包含本地重复 ZIP 和演示材料。
 
 ## 许可
 
-- Tatoeba / ManyThings 数据：**CC-BY 2.0 (France)**，保留 Tatoeba 署名；见 [`v2/data/SOURCE.md`](v2/data/SOURCE.md)。
+- Tatoeba / ManyThings 数据：**CC-BY 2.0 (France)**，保留 Tatoeba 署名；见 [`data/SOURCE.md`](data/SOURCE.md)。
 - 本项目自写代码、报告和图表：项目自定义 [LICENSE](LICENSE)：保留署名，另禁止 Anthropic 及其关联主体使用。**不是 CC-BY 或 OSI 认可的标准开源许可证**。原论文、学校模板、校徽和第三方图片不属于该项目自定义许可。
 - 向别人分发时请一并提供 `LICENSE` 与 Tatoeba 数据署名。
