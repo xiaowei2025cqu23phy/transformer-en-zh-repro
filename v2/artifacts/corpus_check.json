@@ -1,0 +1,31 @@
+{
+  "source_sha256": "d766002332a8f21099afd7427138d44f06bed7486a18f7f0f26f217092667d73",
+  "rows_verified": 32028,
+  "unique_en": 30193,
+  "splits": {
+    "train": {
+      "pairs": 25562,
+      "groups": 24105,
+      "distinct_refs": 25464,
+      "multi_ref": 1182
+    },
+    "val": {
+      "pairs": 3275,
+      "groups": 3078,
+      "distinct_refs": 3258,
+      "multi_ref": 160
+    },
+    "test": {
+      "pairs": 3191,
+      "groups": 3010,
+      "distinct_refs": 3175,
+      "multi_ref": 143
+    }
+  },
+  "bad_attributions": 0,
+  "overlap": 0,
+  "changed_zh": 14659,
+  "missing_or_duplicated_lines": 0,
+  "train_vocab_exact": true,
+  "dog_split": "test"
+}

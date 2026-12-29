@@ -1,0 +1,22 @@
+{
+  "GRU": {
+    "parameters": 5169152,
+    "strict_load": true,
+    "dtype": "float32",
+    "finite": true,
+    "tensors": 34,
+    "path": "classics/runs/GRU/best.pt",
+    "bytes": 20688317,
+    "sha256": "0bfd77ea9528928b17a277d4b757db2d763c1114ecbf843e0838eacd4dedb8ec"
+  },
+  "CNN": {
+    "parameters": 5364224,
+    "strict_load": true,
+    "dtype": "float32",
+    "finite": true,
+    "tensors": 50,
+    "path": "classics/runs/CNN/best.pt",
+    "bytes": 21473485,
+    "sha256": "010b2156ffe2b979f94feae0a26ffcea7a0b02af81b0e56452cbfd9da4846090"
+  }
+}

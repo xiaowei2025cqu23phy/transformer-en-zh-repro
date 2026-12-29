@@ -1,0 +1,17 @@
+{
+  "source": "English NFKC, lower, curly apostrophes to straight, regex, join tokens with one space",
+  "regex": "\\w+|[^\\w\\s]",
+  "target": "Chinese NFC, OpenCC t2s, strip all whitespace, Unicode characters including punctuation",
+  "opencc": "opencc-python-reimplemented==0.1.7",
+  "min_frequency": 2,
+  "special": [
+    "<pad>",
+    "<bos>",
+    "<eos>",
+    "<unk>"
+  ],
+  "order": "frequency descending, ties ascending Unicode; separate train vocabularies",
+  "split": "int(SHA256(UTF8(key)).hexdigest(),16)%10; 0..7 train; 8 val; 9 test; dog demo always test",
+  "example_rule": "test groups 1,126,251,376,501,626,751,876 in SHA256 order + predeclared dog demo",
+  "demo": "Where is your dog?"
+}

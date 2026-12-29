@@ -1,0 +1,103 @@
+{
+  "created_utc": "2026-12-27T19:27:13.483+00:00",
+  "scope": "English to Chinese, two independent baselines, one test lock after both finish",
+  "models": {
+    "GRU": {
+      "family": "RNN",
+      "parameters": 5169152,
+      "encoder_layers": 2,
+      "decoder_layers": 2,
+      "hidden_per_direction": 256,
+      "encoder": "bidirectional reset-after GRU",
+      "decoder": "causal GRU with scaled Luong-style attention, normalized output",
+      "attention": "one head, learned Q,K, memory values"
+    },
+    "CNN": {
+      "family": "CNN",
+      "parameters": 5364224,
+      "encoder_layers": 4,
+      "decoder_layers": 4,
+      "kernel_size": 3,
+      "encoder": "centered GLU convolution",
+      "decoder": "left-padded causal GLU convolution, attention at every layer",
+      "attention": "one head, learned Q,K, memory values",
+      "positions": "fixed sinusoids"
+    }
+  },
+  "hyperparameters": {
+    "d_model": 256,
+    "dropout": 0.1,
+    "target_weights_tied": true,
+    "pretrained": false,
+    "batch": 128,
+    "adam_betas": [
+      0.9,
+      0.98
+    ],
+    "adam_eps": 1e-09,
+    "peak_lr": 0.0012,
+    "warmup_steps": 600,
+    "lr_schedule": "peak * min(step / warmup, sqrt(warmup / step))",
+    "clip_norm": 1.0,
+    "label_smoothing": 0.1,
+    "precision": "float32",
+    "device": "npu:0",
+    "decode_batch": 256,
+    "beam": 4,
+    "length_penalty": 0.8,
+    "max_output": 48,
+    "blocked": [
+      "<pad>",
+      "<bos>",
+      "<unk>"
+    ],
+    "score": "character BLEU-4, SacreBLEU 2.5.1, tokenize none, variable references",
+    "selection": "highest unrounded dev corpus BLEU, earliest tie",
+    "steps_per_epoch": 200,
+    "source_vocab": 4216,
+    "target_vocab": 2362,
+    "seed": 42,
+    "min_epochs": 30,
+    "max_epochs": 30,
+    "patience": 30,
+    "teacher_forcing": true
+  },
+  "data_sha256": {
+    "train.jsonl": "6b230269841558a273b3d82b01eda8f395ff2aa9cabaeebf5955159e683293b3",
+    "val.jsonl": "753b455e86ae02de88ab0a9992f951254a85319cc85b7e2e5d39a562e7b9ab09",
+    "tokenizer.json": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+    "audit.json": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+    "vocab.json": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+    "test.jsonl": "74ec676457cfbe89a89c3ab5c50dd2a0835273669f6c15f08e5f5f2c3a994f81"
+  },
+  "main_lock_sha256": "f1ec4e37892df22a56dca6a0fac12927602c59761515b11ec479c34cb45e60cc",
+  "main_training_sources": {
+    "corpus.py": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+    "network.py": "0ba6489d15d231dfb43754e0bc9952b5e3b30efbb026fa26092afe3bc266de0f",
+    "scoring.py": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+    "nmt_experiment.py": "285fa28bcca9796bc2e8ffe88e598339b43afdd39fb19b69ad331384d6173aee"
+  },
+  "splits": {
+    "train": {
+      "pairs": 25562,
+      "groups": 24105,
+      "distinct_refs": 25464
+    },
+    "val": {
+      "pairs": 3275,
+      "groups": 3078,
+      "distinct_refs": 3258
+    },
+    "test": {
+      "pairs": 3191,
+      "groups": 3010,
+      "distinct_refs": 3175
+    }
+  },
+  "control": "Original Transformer seed 2026, unchanged. Both new models seed 42. No comparison of the original scores used for fitting.",
+  "benchmark": "8 FP32 training steps, synthetic correctness checks and a dev decode smoke check. Discard benchmark weights.",
+  "budget": "Exactly 30 epochs each, 200 steps per epoch, no failed or test-based reselection. One best checkpoint per model.",
+  "rule": "Do not alter a completed fit. Only resolve implementation errors or nonfinite training with a separate logged amendment before any final test.",
+  "test": "Use a single exclusive run marker for both models. Deploy the identical test JSONL in classics/data only after joint locking. Existing parent test data and results are not used in training.",
+  "samples": "Reuse the original eight fixed positions and the predetermined question."
+}

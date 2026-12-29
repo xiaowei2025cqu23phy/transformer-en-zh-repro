@@ -1,0 +1,1 @@
+python -u trainer.py '2026/关闭标签平滑'

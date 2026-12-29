@@ -1,0 +1,9 @@
+{
+  "time_utc": "2026-12-27T18:56:51.976+00:00",
+  "model": "去位置编码",
+  "remote_sha256": "b6326e91e0900bbbaba820ab6cb7aae6d664956232c080e991c0abe036adeae1",
+  "local_sha256": "b6326e91e0900bbbaba820ab6cb7aae6d664956232c080e991c0abe036adeae1",
+  "bytes": 21508705,
+  "archive_sha256": "e9226c2142e2488cba8e21f13e571874c5f6e053eb9fa17eeeb3d496389605fc",
+  "local_path": "D:\\Users\\34745\\Desktop\\transformer\\v2\\runs\\去位置编码\\best.pt"
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Attention Is All You Need",
+  "authors": "Vaswani et al.",
+  "year": 2017,
+  "url": "https://arxiv.org/abs/1706.03762",
+  "supplied_pdf_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+  "note": "页码以下发论文 PDF 为准。表 2 比较架构家族，表 3 使用开发集比较单项改动。本实验不直接对齐语言、规模、计分单位或预算。",
+  "comparisons": {
+    "等宽单头": {
+      "location": "表 3(A)",
+      "page": 9,
+      "component": "注意力头数",
+      "scope": "总宽度不变时比较头数。"
+    },
+    "查询键减半": {
+      "location": "表 3(B)",
+      "page": 9,
+      "component": "键的维度",
+      "scope": "查询与键同步缩小，值保持原宽。"
+    },
+    "前馈减半": {
+      "location": "表 3(C)",
+      "page": 9,
+      "component": "模型容量",
+      "scope": "选取前馈层宽度这一项，改为原来的一半。"
+    },
+    "关闭随机失活": {
+      "location": "表 3(D)",
+      "page": 9,
+      "component": "随机失活",
+      "scope": "单独关闭 dropout。"
+    },
+    "关闭标签平滑": {
+      "location": "表 3(D)",
+      "page": 9,
+      "component": "标签平滑",
+      "scope": "单独关闭标签平滑。"
+    },
+    "可学习位置": {
+      "location": "表 3(E)",
+      "page": 9,
+      "component": "位置表示",
+      "scope": "以正弦表为初值，允许表内参数更新。"
+    },
+    "不缩放点积": {
+      "location": "自设，见第 3.2.1 节",
+      "page": 4,
+      "component": "点积缩放",
+      "scope": "原文讨论缩放的原因，本实验去掉除数。"
+    },
+    "去位置编码": {
+      "location": "自设，见第 3.5 节",
+      "page": 6,
+      "component": "位置编码",
+      "scope": "原文解释如何加入位置，本实验同时移除两端的位置信息。"
+    },
+    "GRU": {
+      "location": "表 2",
+      "page": 8,
+      "component": "循环翻译模型",
+      "scope": "用带注意力的双向 GRU 代表循环模型，不复刻 GNMT 和强化学习。"
+    },
+    "CNN": {
+      "location": "表 2",
+      "page": 8,
+      "component": "卷积翻译模型",
+      "scope": "用简化的门控卷积模型代表卷积家族，细节见登记。"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "registered_utc": "2026-12-27T19:43:51.206+00:00",
+  "scope": "dev-only, descriptive, fixed grid, no test, no tuning or checkpoint replacement",
+  "seeds": [
+    2026,
+    42,
+    7
+  ],
+  "changes": {
+    "完整": {
+      "corresponds": "参照",
+      "description": "四个头，每头 64 维。两端各两层，前馈层 1,024 维。",
+      "parameters": 5370368
+    },
+    "等宽单头": {
+      "corresponds": "表 3(A)",
+      "description": "四头改为单头，总维数仍为 256，点积除以 16。",
+      "parameters": 5370368
+    },
+    "查询键减半": {
+      "corresponds": "表 3(B)",
+      "description": "每头查询、键从 64 维降到 32 维。值仍为 64 维，点积除以 √32。",
+      "parameters": 4975616
+    },
+    "前馈减半": {
+      "corresponds": "表 3(C)",
+      "description": "各前馈子层的中间宽度从 1,024 降到 512。",
+      "parameters": 4319744
+    },
+    "关闭随机失活": {
+      "corresponds": "表 3(D)",
+      "description": "所有 dropout 概率从 0.1 改为 0。标签平滑仍为 0.1。",
+      "parameters": 5370368
+    },
+    "关闭标签平滑": {
+      "corresponds": "表 3(D)",
+      "description": "标签平滑从 0.1 改为 0。dropout 仍为 0.1。",
+      "parameters": 5370368
+    },
+    "可学习位置": {
+      "corresponds": "表 3(E)",
+      "description": "用原共享正弦表初始化，允许位置参数随梯度更新。",
+      "parameters": 5403136
+    },
+    "不缩放点积": {
+      "corresponds": "自设，见 §3.2.1",
+      "description": "所有注意力点积均不除以 √64。",
+      "parameters": 5370368
+    },
+    "去位置编码": {
+      "corresponds": "自设",
+      "description": "两端不加位置向量。",
+      "parameters": 5370368
+    },
+    "GRU": {
+      "corresponds": "表 2 的比较思路",
+      "description": "沿用已登记的双向 GRU 编码器及注意力解码器。",
+      "parameters": 5169152
+    },
+    "CNN": {
+      "corresponds": "表 2 的比较思路",
+      "description": "沿用已登记的门控一维卷积及逐层交叉注意力。",
+      "parameters": 5364224
+    }
+  },
+  "shared": {
+    "d_model": 256,
+    "dropout": 0.1,
+    "target_weights_tied": true,
+    "pretrained": false,
+    "batch": 128,
+    "adam_betas": [
+      0.9,
+      0.98
+    ],
+    "adam_eps": 1e-09,
+    "peak_lr": 0.0012,
+    "warmup_steps": 600,
+    "lr_schedule": "peak * min(step / warmup, sqrt(warmup / step))",
+    "clip_norm": 1.0,
+    "label_smoothing": 0.1,
+    "precision": "float32",
+    "device": "npu:0",
+    "decode_batch": 256,
+    "beam": 4,
+    "length_penalty": 0.8,
+    "max_output": 48,
+    "blocked": [
+      "<pad>",
+      "<bos>",
+      "<unk>"
+    ],
+    "score": "character BLEU-4, SacreBLEU 2.5.1, tokenize none, variable references",
+    "selection": "highest unrounded dev corpus BLEU, earliest tie",
+    "steps_per_epoch": 200,
+    "source_vocab": 4216,
+    "target_vocab": 2362,
+    "min_epochs": 18,
+    "max_epochs": 18,
+    "patience": 18,
+    "teacher_forcing": true
+  },
+  "dev_groups": 3078,
+  "train_pairs": 25562,
+  "queue": [
+    "42/完整",
+    "2026/查询键减半",
+    "2026/前馈减半",
+    "2026/关闭随机失活",
+    "2026/关闭标签平滑",
+    "2026/GRU",
+    "2026/CNN",
+    "7/完整",
+    "7/GRU",
+    "7/CNN",
+    "42/等宽单头",
+    "7/等宽单头",
+    "42/查询键减半",
+    "7/查询键减半",
+    "42/前馈减半",
+    "7/前馈减半",
+    "42/关闭随机失活",
+    "7/关闭随机失活",
+    "42/关闭标签平滑",
+    "7/关闭标签平滑",
+    "42/可学习位置",
+    "7/可学习位置",
+    "42/不缩放点积",
+    "7/不缩放点积",
+    "42/去位置编码",
+    "7/去位置编码"
+  ],
+  "reuse_first_18": {
+    "2026/完整": "runs/完整",
+    "2026/去位置编码": "runs/去位置编码",
+    "2026/等宽单头": "appendix/runs/等宽单头",
+    "2026/可学习位置": "appendix/runs/可学习位置",
+    "2026/不缩放点积": "appendix/runs/不缩放点积",
+    "42/GRU": "classics/runs/GRU",
+    "42/CNN": "classics/runs/CNN"
+  },
+  "statistics": "peak dev in epochs 1..18, earliest tie. Also report epoch 18. Means, sample SD, paired differences to same-seed complete Transformer; no significance claim.",
+  "coverage": "No new weights for history-only cells. No changes to official main, appendix or classic scores.",
+  "inputs": {
+    "train.jsonl": "6b230269841558a273b3d82b01eda8f395ff2aa9cabaeebf5955159e683293b3",
+    "val.jsonl": "753b455e86ae02de88ab0a9992f951254a85319cc85b7e2e5d39a562e7b9ab09",
+    "audit.json": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+    "vocab.json": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+    "tokenizer.json": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b"
+  },
+  "anchors": {
+    "locked.json": "f1ec4e37892df22a56dca6a0fac12927602c59761515b11ec479c34cb45e60cc",
+    "appendix/plan.json": "6877ea628afa8a2de60d04b959289082329eaed5fce4e08b3ea3e03b00a6ddeb",
+    "classics_plan.json": "520a1af9a970654bc2e3b76a51eba7c42804a2dfd7db9196874a3f6462760c24",
+    "network.py": "0ba6489d15d231dfb43754e0bc9952b5e3b30efbb026fa26092afe3bc266de0f",
+    "nmt_experiment.py": "285fa28bcca9796bc2e8ffe88e598339b43afdd39fb19b69ad331384d6173aee",
+    "appendix/nmt_experiment.py": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+    "appendix/network.py": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+    "classics/gru.py": "bf07a75143f59a1c2c0d77816cfb905e80ba36a4eaee90abe05b1f07740548f2",
+    "classics/cnn.py": "ce4700e6c8b713596e3622177f0766bbe9587ba8e5c8443b11541a1037bb5fe6",
+    "classics/beam.py": "d1ba41806c067735e8396935ad30061f0be9ea3e3f9f15de37c424d329e081ef",
+    "scoring.py": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+    "corpus.py": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85"
+  }
+}

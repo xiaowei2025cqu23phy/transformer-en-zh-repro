@@ -1,0 +1,10 @@
+{
+  "job": "2026/关闭标签平滑",
+  "verified_utc": "2026-12-27T20:30:17.124+00:00",
+  "archive_sha256": "d006c4f2c17cf85373c0354cf9ca95e69055fd8f4150d1dc96dc93972582ed8c",
+  "manifest_sha256": "73386c38ab0eb4d3a8a8663ae6564993b3215ae7e5bd667195d8fbfc2c2eec2c",
+  "files": 23,
+  "local_sha256": "53105e9cc648a32c2af00e87504a1c26dcbb1556a38a1af50d732fb894567aae",
+  "remote_sha256": "53105e9cc648a32c2af00e87504a1c26dcbb1556a38a1af50d732fb894567aae",
+  "bytes": 21508897
+}

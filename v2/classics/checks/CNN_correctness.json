@@ -1,0 +1,12 @@
+{
+  "encoder_output": 3.4570693969726562e-06,
+  "encoder_input_grad": 2.5033950805664062e-06,
+  "encoder_weight_grad": 5.7220458984375e-06,
+  "decoder_output": 3.0994415283203125e-06,
+  "decoder_input_grad": 2.1457672119140625e-06,
+  "decoder_weight_grad": 7.62939453125e-06,
+  "causal": 0.0,
+  "source_pad": 2.384185791015625e-06,
+  "incremental": 0.0,
+  "smoothed_loss": 0.0
+}

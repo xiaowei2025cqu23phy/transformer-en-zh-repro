@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-27T19:52:15.958+00:00",
+  "draws": 2000,
+  "seed": 4207,
+  "groups": 3010,
+  "comparisons": [
+    "GRU - Transformer",
+    "CNN - Transformer",
+    "GRU - CNN"
+  ],
+  "method": "Paired resampling of fixed outputs, no change in selection, percentile 95%, not training uncertainty",
+  "script": "8b95503b10d9c0831fac5cf0fce826758971bb706c5df61266063b434a1d6af4"
+}

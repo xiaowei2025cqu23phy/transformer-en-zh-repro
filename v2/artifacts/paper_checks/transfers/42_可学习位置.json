@@ -1,0 +1,10 @@
+{
+  "job": "42/可学习位置",
+  "verified_utc": "2026-12-28T03:25:47.304+00:00",
+  "archive_sha256": "9f4e4232050ea1aa096110db691e26edb9253daf64ef9ebcdca7379134e88758",
+  "manifest_sha256": "2f06e3a427c40803da13b644b100666c8adea32cb163cd37298d65f3950d9d5d",
+  "files": 23,
+  "local_sha256": "e282d57c7284ebf0d98f4e4162cf224fef85858e1647b032d295ac999307032b",
+  "remote_sha256": "e282d57c7284ebf0d98f4e4162cf224fef85858e1647b032d295ac999307032b",
+  "bytes": 21640286
+}

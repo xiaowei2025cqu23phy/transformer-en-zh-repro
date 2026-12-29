@@ -1,0 +1,9 @@
+{
+  "time_utc": "2026-12-27T19:11:41.509+00:00",
+  "model": "不缩放点积",
+  "remote_sha256": "d1767c3397773d02f92304812c024d8fdb270b4fb5adbe440248b87709a0a4f1",
+  "local_sha256": "d1767c3397773d02f92304812c024d8fdb270b4fb5adbe440248b87709a0a4f1",
+  "bytes": 21508705,
+  "archive_sha256": "b1d4d39a85f87a1be7a3ed72c40a6a293cab9e5c97444ea77226ccd39342e137",
+  "local_path": "D:\\Users\\34745\\Desktop\\transformer\\v2\\appendix\\runs\\不缩放点积\\best.pt"
+}

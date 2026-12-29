@@ -1,0 +1,10 @@
+{
+  "job": "7/不缩放点积",
+  "verified_utc": "2026-12-28T03:27:34.197+00:00",
+  "archive_sha256": "ca74e568fc03dd8bb381433f2f9a0d19c3cc36c92ae0f7b023c20ecd7bcd1873",
+  "manifest_sha256": "3604a9f54eb825ede5425593e03c2bdfa7bcd94801eb9a16595befb58edce3cf",
+  "files": 23,
+  "local_sha256": "54548613149182e4da95d65aa5a80920e4fa3e09cb7d96ea5db81016e7b6e111",
+  "remote_sha256": "54548613149182e4da95d65aa5a80920e4fa3e09cb7d96ea5db81016e7b6e111",
+  "bytes": 21508897
+}

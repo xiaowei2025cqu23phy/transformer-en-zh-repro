@@ -1,0 +1,337 @@
+{
+  "seeds": [
+    2026,
+    42,
+    7
+  ],
+  "split": "dev",
+  "epochs": 18,
+  "metric": "max char BLEU, then paired mean",
+  "rows": {
+    "完整": {
+      "scores": [
+        37.03851343114624,
+        37.849099161054134,
+        36.66133128592833
+      ],
+      "mean": 37.18298129270957,
+      "mean_delta": 0.0,
+      "paired": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 16,
+          "path": "runs/完整/dev_history.json",
+          "sha256": "ed495a42c3a3a9e120e427cb6f36d4067ef28e90417aebdf2e40eeb5dbc5635d"
+        },
+        {
+          "seed": 42,
+          "epoch": 18,
+          "path": "paper_checks/runs/42/完整/dev_history.json",
+          "sha256": "76e258703abc427f9c95b1569fa063e08df94be34475739c0ced0b1e9b7f3005"
+        },
+        {
+          "seed": 7,
+          "epoch": 18,
+          "path": "paper_checks/runs/7/完整/dev_history.json",
+          "sha256": "ee2b3d68b79e761df456cbd0d5b4ae7307a4d24d1612a669822e1caf11b29244"
+        }
+      ],
+      "ref": "基准",
+      "label": "完整模型"
+    },
+    "等宽单头": {
+      "scores": [
+        36.03896750489284,
+        36.93286862897265,
+        36.05616681609507
+      ],
+      "mean": 36.34266764998685,
+      "mean_delta": -0.8403136427227148,
+      "paired": [
+        -0.9995459262534041,
+        -0.9162305320814852,
+        -0.6051644698332552
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 16,
+          "path": "appendix/runs/等宽单头/dev_history.json",
+          "sha256": "41f2a9dfa37d7313537600eb5ca9f3947d01de5017213fbab85aff052e209f57"
+        },
+        {
+          "seed": 42,
+          "epoch": 17,
+          "path": "paper_checks/runs/42/等宽单头/dev_history.json",
+          "sha256": "6d803041f519a8c3c2608ddd987a4a2d212adaf2096cb1701af3054957388379"
+        },
+        {
+          "seed": 7,
+          "epoch": 18,
+          "path": "paper_checks/runs/7/等宽单头/dev_history.json",
+          "sha256": "80b4ff5f288a199bfcca02c6d98a13c2964e86c0c89b2d05aa9926a1f910be85"
+        }
+      ],
+      "ref": "表 3(A)",
+      "label": "四头改单头"
+    },
+    "查询键减半": {
+      "scores": [
+        36.36438259024282,
+        36.75274746762716,
+        36.86042904181355
+      ],
+      "mean": 36.65918636656118,
+      "mean_delta": -0.5237949261483905,
+      "paired": [
+        -0.6741308409034232,
+        -1.0963516934269748,
+        0.1990977558852265
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 18,
+          "path": "paper_checks/runs/2026/查询键减半/dev_history.json",
+          "sha256": "f6d97fd83e08b3421f1a4790eeca0e1370bfeec8631f879258040daa7c293ffd"
+        },
+        {
+          "seed": 42,
+          "epoch": 17,
+          "path": "paper_checks/runs/42/查询键减半/dev_history.json",
+          "sha256": "eb46c9d81d3a7c3655e52562247ce045fe70d8c1a63d0b5778da1d8073bf697c"
+        },
+        {
+          "seed": 7,
+          "epoch": 18,
+          "path": "paper_checks/runs/7/查询键减半/dev_history.json",
+          "sha256": "5c04b5c0ad4b4c3fedcc6825e1e056c1540c683dbe64e63fe96dadb9601738ca"
+        }
+      ],
+      "ref": "表 3(B)",
+      "label": "查询和键减半"
+    },
+    "前馈减半": {
+      "scores": [
+        35.780051268495704,
+        37.02599988979572,
+        36.77910972620091
+      ],
+      "mean": 36.52838696149744,
+      "mean_delta": -0.6545943312121238,
+      "paired": [
+        -1.2584621626505381,
+        -0.823099271258414,
+        0.11777844027258055
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 16,
+          "path": "paper_checks/runs/2026/前馈减半/dev_history.json",
+          "sha256": "b4b43e5bfcc0c003e210944ea5c38784a9323ead8b865e3a2458fdaa2fdb7ec2"
+        },
+        {
+          "seed": 42,
+          "epoch": 18,
+          "path": "paper_checks/runs/42/前馈减半/dev_history.json",
+          "sha256": "52ac185a73bd391518c50926122b1dd43c764aa52cece59896e6291978846072"
+        },
+        {
+          "seed": 7,
+          "epoch": 18,
+          "path": "paper_checks/runs/7/前馈减半/dev_history.json",
+          "sha256": "b9c800b22fb74eca06d2001e2fb96a944329b6592a5c25107ee6952b082eb587"
+        }
+      ],
+      "ref": "表 3(C)",
+      "label": "前馈层减半"
+    },
+    "关闭随机失活": {
+      "scores": [
+        35.036468763328855,
+        35.21463310219099,
+        35.3168644472635
+      ],
+      "mean": 35.189322104261116,
+      "mean_delta": -1.9936591884484542,
+      "paired": [
+        -2.002044667817387,
+        -2.634466058863147,
+        -1.3444668386648289
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 16,
+          "path": "paper_checks/runs/2026/关闭随机失活/dev_history.json",
+          "sha256": "45739248ad737439a62b60770df42a58f43aac08b7a967b24e0a644675c88bf3"
+        },
+        {
+          "seed": 42,
+          "epoch": 17,
+          "path": "paper_checks/runs/42/关闭随机失活/dev_history.json",
+          "sha256": "14bd54b87925e24febacdb7aa9a223fddcc95ddabf78db4bac49d2c78bf7cb9f"
+        },
+        {
+          "seed": 7,
+          "epoch": 15,
+          "path": "paper_checks/runs/7/关闭随机失活/dev_history.json",
+          "sha256": "736e8e75579cc7b637efab317ea00632c713f7eea76ce107470abed0d6b53b0a"
+        }
+      ],
+      "ref": "表 3(D)",
+      "label": "关闭 dropout"
+    },
+    "关闭标签平滑": {
+      "scores": [
+        36.78548755796872,
+        36.94564788259346,
+        36.74301866387046
+      ],
+      "mean": 36.82471803481088,
+      "mean_delta": -0.358263257898687,
+      "paired": [
+        -0.25302587317752057,
+        -0.9034512784606719,
+        0.08168737794213143
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 15,
+          "path": "paper_checks/runs/2026/关闭标签平滑/dev_history.json",
+          "sha256": "0808f28187837095d1cc31d74632d381b43648b888ff7140cabddf377d5cccbb"
+        },
+        {
+          "seed": 42,
+          "epoch": 18,
+          "path": "paper_checks/runs/42/关闭标签平滑/dev_history.json",
+          "sha256": "2347fbaab129a45d5f32314511ea083b60d411907c7793a26b0e191380047ac3"
+        },
+        {
+          "seed": 7,
+          "epoch": 18,
+          "path": "paper_checks/runs/7/关闭标签平滑/dev_history.json",
+          "sha256": "30689ec9251e826611887b22cf892606a977fded84e655e9cef9f4fe605f7286"
+        }
+      ],
+      "ref": "表 3(D)",
+      "label": "关闭标签平滑"
+    },
+    "可学习位置": {
+      "scores": [
+        37.20324312839459,
+        38.07034353371184,
+        37.139453552706044
+      ],
+      "mean": 37.47101340493749,
+      "mean_delta": 0.28803211222792413,
+      "paired": [
+        0.1647296972483474,
+        0.2212443726577078,
+        0.4781222667777172
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 16,
+          "path": "appendix/runs/可学习位置/dev_history.json",
+          "sha256": "e61a6ed449c2889ee2ea65cc4ea4c6079771f9c4cbb10eddf6e274febbde96f1"
+        },
+        {
+          "seed": 42,
+          "epoch": 18,
+          "path": "paper_checks/runs/42/可学习位置/dev_history.json",
+          "sha256": "15a04f7f286438db5d469bd8916e6ca26019c57ef89a73d7c6297adbe5e9b4db"
+        },
+        {
+          "seed": 7,
+          "epoch": 18,
+          "path": "paper_checks/runs/7/可学习位置/dev_history.json",
+          "sha256": "fc15d95e50ba4ec8b3b02b53c629403ca43535ed8d1d0a90312a1ad56abb708c"
+        }
+      ],
+      "ref": "表 3(E)",
+      "label": "可学习位置"
+    },
+    "不缩放点积": {
+      "scores": [
+        24.130797199194443,
+        23.673699184541253,
+        26.00801362643661
+      ],
+      "mean": 24.604170003390767,
+      "mean_delta": -12.578811289318798,
+      "paired": [
+        -12.907716231951799,
+        -14.175399976512882,
+        -10.653317659491716
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 18,
+          "path": "appendix/runs/不缩放点积/dev_history.json",
+          "sha256": "4e1f7fb40b717eb33e64faf4fbb13886b47aa0f91225fd8da6b1bac43658a3f1"
+        },
+        {
+          "seed": 42,
+          "epoch": 18,
+          "path": "paper_checks/runs/42/不缩放点积/dev_history.json",
+          "sha256": "262091e8f9d2b4d6d63f769b4036938dd24fcfa96624324e01ea9e138d1e0eef"
+        },
+        {
+          "seed": 7,
+          "epoch": 18,
+          "path": "paper_checks/runs/7/不缩放点积/dev_history.json",
+          "sha256": "14cbecc3ca9b0bfb90e9cbe4030fc930775d5754fa7e63264528469586678776"
+        }
+      ],
+      "ref": "自设",
+      "label": "不缩放点积"
+    },
+    "去位置编码": {
+      "scores": [
+        34.56895152763578,
+        35.73419891250878,
+        34.855363715575066
+      ],
+      "mean": 35.05283805190654,
+      "mean_delta": -2.1301432408030245,
+      "paired": [
+        -2.46956190351046,
+        -2.1149002485453536,
+        -1.8059675703532605
+      ],
+      "source": [
+        {
+          "seed": 2026,
+          "epoch": 16,
+          "path": "runs/去位置编码/dev_history.json",
+          "sha256": "6bffddc940c7cda9c56cfc6fcdbd18235626e4827247429588a3e4658fe6243f"
+        },
+        {
+          "seed": 42,
+          "epoch": 18,
+          "path": "paper_checks/runs/42/去位置编码/dev_history.json",
+          "sha256": "cea05aa616dc6ff99fd24f9299e04583f6c74778979f0282e55378a690adff37"
+        },
+        {
+          "seed": 7,
+          "epoch": 18,
+          "path": "paper_checks/runs/7/去位置编码/dev_history.json",
+          "sha256": "8040a6d99fbbddb32aa9a0fe75baee5a3dbf15f9de018c94c830cb6e9dca3593"
+        }
+      ],
+      "ref": "自设",
+      "label": "去掉位置编码"
+    }
+  },
+  "plan_sha256": "62faef8c7f085d2d85bc9f7429ecce63338538e40626bc2d90def9ed5a9257a4"
+}

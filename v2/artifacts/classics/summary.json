@@ -1,0 +1,320 @@
+{
+  "plan_sha256": "520a1af9a970654bc2e3b76a51eba7c42804a2dfd7db9196874a3f6462760c24",
+  "main_lock_sha256": "f1ec4e37892df22a56dca6a0fac12927602c59761515b11ec479c34cb45e60cc",
+  "lock_sha256": "49b49d4be6c1a2d2f4e2b6f657785140b90f115f218a734ca2be7e657523a160",
+  "locked_utc": "2026-12-27T19:54:54.198+00:00",
+  "started_utc": "2026-12-27T19:55:29.473+00:00",
+  "finished_utc": "2026-12-27T19:55:34.681+00:00",
+  "verified_files": 85,
+  "matches": 30,
+  "train_checks": {
+    "GRU": {
+      "verified_steps": 6000,
+      "verified_orders": 30,
+      "examples": 766860,
+      "train_tokens": 8211210
+    },
+    "CNN": {
+      "verified_steps": 6000,
+      "verified_orders": 30,
+      "examples": 766860,
+      "train_tokens": 8211210
+    }
+  },
+  "splits": {
+    "train": {
+      "pairs": 25562,
+      "groups": 24105,
+      "distinct_refs": 25464
+    },
+    "val": {
+      "pairs": 3275,
+      "groups": 3078,
+      "distinct_refs": 3258
+    },
+    "test": {
+      "pairs": 3191,
+      "groups": 3010,
+      "distinct_refs": 3175
+    }
+  },
+  "models": {
+    "GRU": {
+      "seed": 42,
+      "parameters": 5169152,
+      "best_epoch": 27,
+      "dev_bleu": 40.54867063124128,
+      "test_bleu": 41.29824554249106,
+      "train_seconds": 849.9473322960548,
+      "dev_seconds": 62.22535115201026,
+      "run_seconds": 916.8599786041304,
+      "test_seconds": 2.3978169460315257,
+      "best_lr": 0.00039999999999999996,
+      "best_step": 5400,
+      "epochs": 30,
+      "max_check_error": 1.9073486328125e-06,
+      "path": "classics/runs/GRU",
+      "weights": {
+        "parameters": 5169152,
+        "strict_load": true,
+        "dtype": "float32",
+        "finite": true,
+        "tensors": 34,
+        "path": "classics/runs/GRU/best.pt",
+        "bytes": 20688317,
+        "sha256": "0bfd77ea9528928b17a277d4b757db2d763c1114ecbf843e0838eacd4dedb8ec"
+      }
+    },
+    "CNN": {
+      "seed": 42,
+      "parameters": 5364224,
+      "best_epoch": 29,
+      "dev_bleu": 40.830643643005885,
+      "test_bleu": 41.408820877618965,
+      "train_seconds": 384.1053415311035,
+      "dev_seconds": 88.38240697979927,
+      "run_seconds": 476.9989354060963,
+      "test_seconds": 2.1106433030217886,
+      "best_lr": 0.00038596051254160613,
+      "best_step": 5800,
+      "epochs": 30,
+      "max_check_error": 7.62939453125e-06,
+      "path": "classics/runs/CNN",
+      "weights": {
+        "parameters": 5364224,
+        "strict_load": true,
+        "dtype": "float32",
+        "finite": true,
+        "tensors": 50,
+        "path": "classics/runs/CNN/best.pt",
+        "bytes": 21473485,
+        "sha256": "010b2156ffe2b979f94feae0a26ffcea7a0b02af81b0e56452cbfd9da4846090"
+      }
+    },
+    "Transformer": {
+      "seed": 2026,
+      "parameters": 5370368,
+      "best_epoch": 26,
+      "dev_bleu": 39.0044492338973,
+      "test_bleu": 39.93303874078256,
+      "train_seconds": 535.7921666700859,
+      "dev_seconds": 90.56612358777784,
+      "run_seconds": 637.0189088291954,
+      "test_seconds": 3.5997152680065483,
+      "best_lr": 0.00040761973229205443,
+      "best_step": 5200,
+      "epochs": 30,
+      "path": "runs/完整"
+    }
+  },
+  "examples": [
+    {
+      "id": 1,
+      "en": "I don't remember much about that woman.",
+      "key": "i don ' t remember much about that woman .",
+      "refs": [
+        "我对那位女士印象不深。"
+      ],
+      "originals": [
+        "我对那位女士印象不深。"
+      ],
+      "lines": [
+        25992
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #6546401 (OsoHombre) & #8975244 (WilsonWong)"
+      ],
+      "translations": {
+        "Transformer": "我不记得那个女人。",
+        "GRU": "我不记得那个女人很多。",
+        "CNN": "我不记得那个女人。"
+      }
+    },
+    {
+      "id": 126,
+      "en": "Did you eat at home before you came here?",
+      "key": "did you eat at home before you came here ?",
+      "refs": [
+        "你来之前在家里吃饭了吗？"
+      ],
+      "originals": [
+        "你來之前在家裡吃飯了嗎？"
+      ],
+      "lines": [
+        26997
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #2772570 (CK) & #6624740 (verdastelo9604)"
+      ],
+      "translations": {
+        "Transformer": "你在这里吃前面吗？",
+        "GRU": "你在这里之前先吃早饭了吗？",
+        "CNN": "你在这里吃午饭了吗？"
+      }
+    },
+    {
+      "id": 251,
+      "en": "I am here on business.",
+      "key": "i am here on business .",
+      "refs": [
+        "我在这里出差。"
+      ],
+      "originals": [
+        "我在這裡出差。"
+      ],
+      "lines": [
+        6749
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #61602 (CK) & #918012 (Martha)"
+      ],
+      "translations": {
+        "Transformer": "我在这里出差。",
+        "GRU": "我在这里出差。",
+        "CNN": "我在这里出差。"
+      }
+    },
+    {
+      "id": 376,
+      "en": "Do you know how to use this camera?",
+      "key": "do you know how to use this camera ?",
+      "refs": [
+        "你会用这台相机吗？"
+      ],
+      "originals": [
+        "你会用这台相机吗？"
+      ],
+      "lines": [
+        22599
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #70104 (CK) & #2029354 (ydcok)"
+      ],
+      "translations": {
+        "Transformer": "你知道如何使用这台相机吗？",
+        "GRU": "你知道如何使用相机吗？",
+        "CNN": "你会用这台相机吗？"
+      }
+    },
+    {
+      "id": 501,
+      "en": "Wooden furniture is heavy.",
+      "key": "wooden furniture is heavy .",
+      "refs": [
+        "木质家具沉甸甸的。"
+      ],
+      "originals": [
+        "木质家具沉甸甸的。"
+      ],
+      "lines": [
+        12015
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #11272591 (Aphima) & #9991942 (GlossaMatik)"
+      ],
+      "translations": {
+        "Transformer": "木质房子很重。",
+        "GRU": "木屋有很重具。",
+        "CNN": "木头很重。"
+      }
+    },
+    {
+      "id": 626,
+      "en": "Please come.",
+      "key": "please come .",
+      "refs": [
+        "请来吧。",
+        "欢迎光临。"
+      ],
+      "originals": [
+        "请来吧。",
+        "歡迎光臨。"
+      ],
+      "lines": [
+        624,
+        625
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #324997 (CK) & #5102210 (mirrorvan)",
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #324997 (CK) & #13112084 (LeviHighway)"
+      ],
+      "translations": {
+        "Transformer": "请来。",
+        "GRU": "请进来。",
+        "CNN": "请来。"
+      }
+    },
+    {
+      "id": 751,
+      "en": "We're worried.",
+      "key": "we ' re worried .",
+      "refs": [
+        "我们很担心。"
+      ],
+      "originals": [
+        "我们很担心。"
+      ],
+      "lines": [
+        1293
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #2203589 (CK) & #7704613 (leafjensen)"
+      ],
+      "translations": {
+        "Transformer": "我们担心。",
+        "GRU": "我们担心。",
+        "CNN": "我们担心。"
+      }
+    },
+    {
+      "id": 876,
+      "en": "How much does this fountain pen cost?",
+      "key": "how much does this fountain pen cost ?",
+      "refs": [
+        "这支钢笔多少钱？"
+      ],
+      "originals": [
+        "這支鋼筆多少錢？"
+      ],
+      "lines": [
+        24653
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #13186331 (araneo) & #9054767 (xjjAstrus)"
+      ],
+      "translations": {
+        "Transformer": "这支钢笔多少钱？",
+        "GRU": "这支钢笔多少钱？",
+        "CNN": "这支钢笔要多少钱？"
+      }
+    },
+    {
+      "id": 409,
+      "en": "Where is your dog?",
+      "key": "where is your dog ?",
+      "refs": [
+        "你的狗在哪儿？",
+        "你的狗在哪里？"
+      ],
+      "originals": [
+        "你的狗在哪儿？",
+        "你的狗在哪里？"
+      ],
+      "lines": [
+        3778,
+        3779
+      ],
+      "attributions": [
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #461908 (regisb) & #462030 (fucongcong)",
+        "CC-BY 2.0 (France) Attribution: tatoeba.org #461908 (regisb) & #3627962 (suitchic)"
+      ],
+      "translations": {
+        "Transformer": "你的狗在哪？",
+        "GRU": "你的狗在哪里？",
+        "CNN": "你的狗在哪里？"
+      }
+    }
+  ],
+  "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+  "test_sha256": "74ec676457cfbe89a89c3ab5c50dd2a0835273669f6c15f08e5f5f2c3a994f81"
+}

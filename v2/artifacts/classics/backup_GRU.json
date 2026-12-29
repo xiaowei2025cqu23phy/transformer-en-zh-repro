@@ -1,0 +1,9 @@
+{
+  "name": "GRU",
+  "verified_utc": "2026-12-27T19:46:43.099+00:00",
+  "archive_sha256": "6c3e64d9e315ceb4fbf4a3b81a5a3b49fdfaf63d5b7f4ca5777602aadbb4e2dd",
+  "remote_sha256": "0bfd77ea9528928b17a277d4b757db2d763c1114ecbf843e0838eacd4dedb8ec",
+  "local_sha256": "0bfd77ea9528928b17a277d4b757db2d763c1114ecbf843e0838eacd4dedb8ec",
+  "local_path": "classics/runs/GRU/best.pt",
+  "bytes": 20688317
+}

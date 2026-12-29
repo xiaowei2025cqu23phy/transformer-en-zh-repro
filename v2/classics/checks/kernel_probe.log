@@ -1,0 +1,18 @@
+/opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/utils/_path_manager.py:66: UserWarning: Permission mismatch: The owner of /opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/lib/libop_plugin_atb.so does not match.
+  warnings.warn(f"Permission mismatch: The owner of {path} does not match.")
+KERNEL CHECK ONLY, no optimizer and no corpus Ascend910B3
+/opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1393: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at ../torch_npu/csrc/aten/common/TensorFactories.cpp:340.)
+  result = _VF.gru(
+/opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1393: UserWarning: torch_npu.npu_gru is deprecated and will be removed in future version. Use torch.nn.GRU instead. (Triggered internally at ../third_party/op-plugin/op_plugin/OpInterface.cpp:859.)
+  result = _VF.gru(
+FAILED gru The Inner error is reported as above. The process exits for this inner error, and the current working operator name is DynamicGRUV2.
+Since the operator is called asynchronously, the stacktrace may be inaccurate. If you want to get the accurate stacktrace, please set the environment variable ASCEND_LAUNCH_BLOCKING=1.
+Note: ASCEND_LAUNCH_BLOCKING=1 will force ops to run in synchronous mode, resulting in performance degradation. Please unset ASCEND_LAUNCH_BLOCKING in time after debugging.
+[ERROR] 2026-12-28-03:26:25 (PID:9801, Device:0, RankID:-1) ERR00100 PTA call acl api failed.
+[PID: 9801] 2026-12-28-03:26:25.834.354 Unsupported_Operator(EZ3002): Optype [DynamicGRUV2Hidden] of Ops kernel [AIcoreEngine] is unsupported. Reason: [tbe-custom]:op type DynamicGRUV2Hidden is not found in this op store.[tbe-custom]:op type DynamicGRUV2Hidden is not found in this op store.[Static shape check]:data type DT_FLOAT of input [weight_hidden] is not supported. All supported data type and format of tensor input1.weight_hidden is: Data Type: {DT_FLOAT16,DT_FLOAT16,DT_FLOAT16,DT_FLOAT16}Format:{FRACTAL_Z,FRACTAL_Z,FRACTAL_Z,FRACTAL_Z}.
+        Possible Cause: The operator type is unsupported in the operator information library due to specification mismatch.
+        Solution: Submit an issue to request for support at https://gitee.com/ascend, or remove this type of operators from your model.
+     
+conv torch.float32 torch.float32 0.059970855712890625 max_abs vs CPU 2.5976948738098145 2.4705252647399902
+conv torch.float32 torch.float32 0.0020880699157714844 max_abs vs CPU 2.5639710426330566 2.4705252647399902
+conv torch.float32 torch.float32 0.001833200454711914 max_abs vs CPU 2.7710156440734863 2.4705252647399902

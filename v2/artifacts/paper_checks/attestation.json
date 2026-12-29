@@ -1,0 +1,10 @@
+{
+  "verified_utc": "2026-12-28T03:43:39.674+00:00",
+  "files": {
+    "input.sha256": "d6a3694b6409d671e224696e9481204dd061996ca45deb313f1f1071788c5f4d",
+    "checks/completed.sha256": "921e96a28dfa35325910327d3d6ea24c5c0b145959afb0c8fad959a74174d18e",
+    "dev.out": "e3b4f3704f38518da4fcf44da6ff5db73867221b83cf61a88413557c08fc4c7c"
+  },
+  "jobs": 26,
+  "test_file_absent": true
+}

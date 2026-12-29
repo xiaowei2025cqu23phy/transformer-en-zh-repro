@@ -1,0 +1,93 @@
+{
+  "reviewer": "Codex CLI · independent reviewer A · read-only",
+  "scope": "Independent standard-library recomputation from histories and SHA-256 manifests. No training or decoding.",
+  "input_plan_sha256": "62faef8c7f085d2d85bc9f7429ecce63338538e40626bc2d90def9ed5a9257a4",
+  "receipt_sha256": "417226130fff622a1ab45d111527e80444d7d513620addb39ba6ccf38075f473",
+  "rounding_decimals": 4,
+  "comparisons_verified": 55,
+  "records": {
+    "完整": {
+      "best_mean": 37.183,
+      "best_sample_sd": 0.6069,
+      "best_delta": 0.0,
+      "epoch18_mean": 37.145,
+      "epoch18_delta": 0.0
+    },
+    "等宽单头": {
+      "best_mean": 36.3427,
+      "best_sample_sd": 0.5112,
+      "best_delta": -0.8403,
+      "epoch18_mean": 36.108,
+      "epoch18_delta": -1.037
+    },
+    "查询键减半": {
+      "best_mean": 36.6592,
+      "best_sample_sd": 0.2609,
+      "best_delta": -0.5238,
+      "epoch18_mean": 36.6459,
+      "epoch18_delta": -0.499
+    },
+    "前馈减半": {
+      "best_mean": 36.5284,
+      "best_sample_sd": 0.6597,
+      "best_delta": -0.6546,
+      "epoch18_mean": 36.5148,
+      "epoch18_delta": -0.6301
+    },
+    "关闭随机失活": {
+      "best_mean": 35.1893,
+      "best_sample_sd": 0.1419,
+      "best_delta": -1.9937,
+      "epoch18_mean": 34.9076,
+      "epoch18_delta": -2.2373
+    },
+    "关闭标签平滑": {
+      "best_mean": 36.8247,
+      "best_sample_sd": 0.1069,
+      "best_delta": -0.3583,
+      "epoch18_mean": 36.6578,
+      "epoch18_delta": -0.4872
+    },
+    "可学习位置": {
+      "best_mean": 37.471,
+      "best_sample_sd": 0.52,
+      "best_delta": 0.288,
+      "epoch18_mean": 37.4049,
+      "epoch18_delta": 0.2599
+    },
+    "不缩放点积": {
+      "best_mean": 24.6042,
+      "best_sample_sd": 1.2371,
+      "best_delta": -12.5788,
+      "epoch18_mean": 24.6042,
+      "epoch18_delta": -12.5408
+    },
+    "去位置编码": {
+      "best_mean": 35.0528,
+      "best_sample_sd": 0.6072,
+      "best_delta": -2.1301,
+      "epoch18_mean": 35.0361,
+      "epoch18_delta": -2.1088
+    },
+    "GRU": {
+      "best_mean": 39.1406,
+      "best_sample_sd": 0.2497,
+      "best_delta": 1.9576,
+      "epoch18_mean": 38.9353,
+      "epoch18_delta": 1.7903
+    },
+    "CNN": {
+      "best_mean": 39.0721,
+      "best_sample_sd": 0.3306,
+      "best_delta": 1.8891,
+      "epoch18_mean": 39.0721,
+      "epoch18_delta": 1.9271
+    }
+  },
+  "epochs_verified": 594,
+  "order_pairs": 540,
+  "new_weights": 26,
+  "verified_files": 598,
+  "dev_predictions": 80028,
+  "bleu_absolute_error_below": 3e-14
+}

@@ -1,0 +1,5 @@
+/opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/utils/_path_manager.py:66: UserWarning: Permission mismatch: The owner of /opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/lib/libop_plugin_atb.so does not match.
+  warnings.warn(f"Permission mismatch: The owner of {path} does not match.")
+dev verified GRU 27 40.54867063124128
+dev verified CNN 29 40.830643643005885
+LOCK_SHA256 49b49d4be6c1a2d2f4e2b6f657785140b90f115f218a734ca2be7e657523a160

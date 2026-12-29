@@ -1,0 +1,15 @@
+{
+  "epochs": 30,
+  "best_epoch": 29,
+  "best_step": 5800,
+  "best_lr": 0.00038596051254160613,
+  "best_dev_bleu": 40.830643643005885,
+  "train_seconds": 384.1053415311035,
+  "dev_seconds": 88.38240697979927,
+  "fit_wall_seconds": 475.7028032161761,
+  "run_wall_seconds": 476.9989354060963,
+  "peak_mib": 767.4306640625,
+  "end_utc": "2026-12-27T19:54:29.814+00:00",
+  "checkpoint_sha256": "010b2156ffe2b979f94feae0a26ffcea7a0b02af81b0e56452cbfd9da4846090",
+  "bytes": 21473485
+}

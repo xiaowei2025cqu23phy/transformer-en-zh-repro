@@ -1,0 +1,9 @@
+{
+  "time_utc": "2026-12-27T18:46:14.999+00:00",
+  "model": "完整",
+  "remote_sha256": "038dd58222466d0a0fd153f87417b331d05f564a5781c02722c3effeec335f2e",
+  "local_sha256": "038dd58222466d0a0fd153f87417b331d05f564a5781c02722c3effeec335f2e",
+  "bytes": 21508705,
+  "archive_sha256": "cc8e98e5a65dd6e6c080cbbdd33b9a3ffef0529946b8a24586b11f50bf4768c3",
+  "local_path": "D:\\Users\\34745\\Desktop\\transformer\\v2\\runs\\完整\\best.pt"
+}

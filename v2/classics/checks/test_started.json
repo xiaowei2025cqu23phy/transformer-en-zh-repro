@@ -1,0 +1,6 @@
+{
+  "started_utc": "2026-12-27T19:55:29.473+00:00",
+  "lock_sha256": "49b49d4be6c1a2d2f4e2b6f657785140b90f115f218a734ca2be7e657523a160",
+  "command": "python -u evaluate.py test 49b49d4be6c1a2d2f4e2b6f657785140b90f115f218a734ca2be7e657523a160",
+  "test_sha256": "74ec676457cfbe89a89c3ab5c50dd2a0835273669f6c15f08e5f5f2c3a994f81"
+}

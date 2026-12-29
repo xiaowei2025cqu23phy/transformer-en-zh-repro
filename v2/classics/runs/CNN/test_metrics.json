@@ -1,0 +1,38 @@
+{
+  "bleu": 41.408820877618965,
+  "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+  "sentences": 3010,
+  "distinct_references": 3175,
+  "counts": [
+    20062,
+    12237,
+    8055,
+    5435
+  ],
+  "totals": [
+    27400,
+    24390,
+    21380,
+    18373
+  ],
+  "precisions": [
+    73.21897810218978,
+    50.17220172201722,
+    37.67539756782039,
+    29.58145104229032
+  ],
+  "brevity_penalty": 0.9205594254227103,
+  "hyp_chars": 27400,
+  "effective_ref_chars": 29668,
+  "inference_seconds": 2.1106433030217886,
+  "score_seconds": 0.2778581161983311,
+  "limit_reached": 0,
+  "started_utc": "2026-12-27T19:55:32.219+00:00",
+  "ended_utc": "2026-12-27T19:55:34.679+00:00",
+  "lock_sha256": "49b49d4be6c1a2d2f4e2b6f657785140b90f115f218a734ca2be7e657523a160",
+  "best_epoch": 29,
+  "checkpoint_sha256": "010b2156ffe2b979f94feae0a26ffcea7a0b02af81b0e56452cbfd9da4846090",
+  "test_sha256": "74ec676457cfbe89a89c3ab5c50dd2a0835273669f6c15f08e5f5f2c3a994f81",
+  "predictions_sha256": "e2cf575f922281ba8954c4e32445b0c67d4172d4a59cbc7a5c9d1402e7a32959",
+  "wall_seconds": 2.461855670902878
+}

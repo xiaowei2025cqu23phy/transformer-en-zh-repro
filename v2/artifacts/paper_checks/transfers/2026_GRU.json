@@ -1,0 +1,10 @@
+{
+  "job": "2026/GRU",
+  "verified_utc": "2026-12-27T20:50:57.529+00:00",
+  "archive_sha256": "da521ef90b1d068f2463a05be4cd0df315082eaa7fca8df99ee9155c8081c380",
+  "manifest_sha256": "612c6bcb63b3715d4c3926bc07a93469cd110d9a1693d368797cded2f02bd2b2",
+  "files": 23,
+  "local_sha256": "844dc06abf22cc7f3c05a7e3312096727dcc3a329629bd8e75b34e3b65546856",
+  "remote_sha256": "844dc06abf22cc7f3c05a7e3312096727dcc3a329629bd8e75b34e3b65546856",
+  "bytes": 20688381
+}

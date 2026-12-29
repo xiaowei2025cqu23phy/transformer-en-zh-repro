@@ -1,0 +1,10 @@
+{
+  "job": "7/等宽单头",
+  "verified_utc": "2026-12-27T21:20:41.107+00:00",
+  "archive_sha256": "3a34cf51b5a420a99cfc4bf33b49d7d272b91d3a19cb28cec23a3e79bc3e0585",
+  "manifest_sha256": "c3e0ea18e143907ef373f2b076debf78cf45ed8351db401778d62fd2aab1c67e",
+  "files": 23,
+  "local_sha256": "a95609b9436eaa0799dec7915fca2130a7fbc9d6edbaacc9171419cc2195af3b",
+  "remote_sha256": "a95609b9436eaa0799dec7915fca2130a7fbc9d6edbaacc9171419cc2195af3b",
+  "bytes": 21508897
+}

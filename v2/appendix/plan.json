@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-27T18:41:37.779+00:00",
+  "names": [
+    "等宽单头",
+    "不缩放点积",
+    "可学习位置"
+  ],
+  "epochs": 18,
+  "score": "dev only; highest BLEU of epochs 1..18",
+  "main_scope": "first 18 epochs of complete model, reused without re-training",
+  "test_data_excluded": true,
+  "scripts_and_inputs": {
+    "network.py": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+    "corpus.py": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+    "scoring.py": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+    "nmt_experiment.py": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+    "dev_only.sh": "d02737039c0864ccf28596396fa6d81806a4b4191c008296705ce95468c846f0",
+    "data/train.jsonl": "6b230269841558a273b3d82b01eda8f395ff2aa9cabaeebf5955159e683293b3",
+    "data/val.jsonl": "753b455e86ae02de88ab0a9992f951254a85319cc85b7e2e5d39a562e7b9ab09",
+    "data/vocab.json": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+    "data/tokenizer.json": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+    "data/audit.json": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f"
+  },
+  "changes": [
+    "256-wide single head instead of four 64-wide heads, still scaled",
+    "four heads, raw QK scores, no division by sqrt(64)",
+    "same shared sinusoid table as initialization, trainable instead of fixed"
+  ]
+}

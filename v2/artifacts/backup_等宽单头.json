@@ -1,0 +1,9 @@
+{
+  "time_utc": "2026-12-27T19:04:51.357+00:00",
+  "model": "等宽单头",
+  "remote_sha256": "b8c925ee388a94745e0ce3009520cef8802c586e60548e01e6683d02474b8322",
+  "local_sha256": "b8c925ee388a94745e0ce3009520cef8802c586e60548e01e6683d02474b8322",
+  "bytes": 21508705,
+  "archive_sha256": "3d5effc7e4d65497eb94e2f7000c4f0b0fe58b96b12b8ea7d30819b3c48cd10d",
+  "local_path": "D:\\Users\\34745\\Desktop\\transformer\\v2\\appendix\\runs\\等宽单头\\best.pt"
+}

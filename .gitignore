@@ -1,0 +1,56 @@
+# Python / Jupyter / editors
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.part
+*.incoming
+*.bak
+~$*
+
+# Local agents, build intermediates and downloaded dependencies
+.agent/
+**/.build/
+**/.chart-data-*/
+**/.validation/
+
+# Local-only duplicate of the delivery archive (33 .pt weights are in Git LFS)
+/v2/deliverables/*.zip
+/v2/deliverables/*.zip.sha256
+
+# Local historical archive if recreated inside the workspace
+/_local_archive/
+
+# Presentation and slide-derived material is kept local-only (school template/branding)
+/v2/deliverables/*.pptx
+/v2/deliverables/*.pdf
+/v2/artifacts/v5_slides/
+/v2/artifacts/v5_slides.jpg
+/v2/artifacts/v5_content.json
+/v2/artifacts/v5_checks.json
+/v2/artifacts/render_review.json
+/v2/artifacts/SHA256SUMS.txt
+/v2/PPT_V5_QA.md
+/v2/QA.md
+/v2/deck_v5/
+/v2/build_v5.ps1
+/v2/check_slides_v5.py
+/v2/manifest.py
+/v2/check_delivery.py
+/v2/package_delivery.py

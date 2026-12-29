@@ -1,0 +1,9 @@
+{
+  "gru_output": 4.470348358154297e-07,
+  "gru_input_grad": 1.9073486328125e-06,
+  "gru_recurrent_grad": 7.748603820800781e-07,
+  "causal": 0.0,
+  "source_pad": 1.430511474609375e-06,
+  "incremental": 0.0,
+  "smoothed_loss": 0.0
+}

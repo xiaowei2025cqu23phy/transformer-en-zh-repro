@@ -1,0 +1,33 @@
+{
+  "bleu": 35.780051268495704,
+  "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+  "sentences": 3078,
+  "distinct_references": 3258,
+  "counts": [
+    19368,
+    11124,
+    6740,
+    4135
+  ],
+  "totals": [
+    26561,
+    23483,
+    20405,
+    17329
+  ],
+  "precisions": [
+    72.91894130492075,
+    47.37043818932845,
+    33.03111982357265,
+    23.86173466443534
+  ],
+  "brevity_penalty": 0.8808413461425567,
+  "hyp_chars": 26561,
+  "effective_ref_chars": 29931,
+  "inference_seconds": 2.7897340240888298,
+  "score_seconds": 0.27883640211075544,
+  "limit_reached": 0,
+  "epoch": 16,
+  "step": 3200,
+  "lr": 0.0005196152422706631
+}

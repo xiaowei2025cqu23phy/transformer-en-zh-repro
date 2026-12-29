@@ -1,0 +1,10 @@
+{
+  "job": "7/查询键减半",
+  "verified_utc": "2026-12-27T21:47:03.689+00:00",
+  "archive_sha256": "53474d5dd1acf09864d140d5b6cede05e62be316e01b710abbfb95236cd67be9",
+  "manifest_sha256": "77ecbd8f5c25ee405003b03670694964e2fbbde992fa0870c30f5ca583bb658a",
+  "files": 23,
+  "local_sha256": "e0da48b736f9605a261b0f925d8e11ce538732e9b918521d67c3b42236d5340d",
+  "remote_sha256": "e0da48b736f9605a261b0f925d8e11ce538732e9b918521d67c3b42236d5340d",
+  "bytes": 19929825
+}

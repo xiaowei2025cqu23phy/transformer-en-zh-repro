@@ -1,0 +1,267 @@
+{
+  "verified_utc": "2026-12-27T19:19:08.965+00:00",
+  "archive_sha256": "f5708b29e202bd41dfca2e19a9bd105a7a7f629bfd9090f15fcd414228db377b",
+  "files": {
+    "runs/不缩放点积/audit.json": {
+      "local_sha256": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+      "remote_sha256": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+      "bytes": 3012
+    },
+    "runs/不缩放点积/best.pt": {
+      "local_sha256": "d1767c3397773d02f92304812c024d8fdb270b4fb5adbe440248b87709a0a4f1",
+      "remote_sha256": "d1767c3397773d02f92304812c024d8fdb270b4fb5adbe440248b87709a0a4f1",
+      "bytes": 21508705
+    },
+    "runs/不缩放点积/command.txt": {
+      "local_sha256": "982923fc7e8fc6ca9c4c99cd23e176f0386692209e1b80379c3169f038c535fa",
+      "remote_sha256": "982923fc7e8fc6ca9c4c99cd23e176f0386692209e1b80379c3169f038c535fa",
+      "bytes": 59
+    },
+    "runs/不缩放点积/config.json": {
+      "local_sha256": "4010602a9103f1bb58e2709cae35ffa34c33bdee971cd583dce6b7dcd7088d04",
+      "remote_sha256": "4010602a9103f1bb58e2709cae35ffa34c33bdee971cd583dce6b7dcd7088d04",
+      "bytes": 1214
+    },
+    "runs/不缩放点积/dev_history.json": {
+      "local_sha256": "4e1f7fb40b717eb33e64faf4fbb13886b47aa0f91225fd8da6b1bac43658a3f1",
+      "remote_sha256": "4e1f7fb40b717eb33e64faf4fbb13886b47aa0f91225fd8da6b1bac43658a3f1",
+      "bytes": 19402
+    },
+    "runs/不缩放点积/dev_metrics.json": {
+      "local_sha256": "022099155507c91685c10a674c7c929cb2f226ad198b0b4c61c22bc87e5459bb",
+      "remote_sha256": "022099155507c91685c10a674c7c929cb2f226ad198b0b4c61c22bc87e5459bb",
+      "bytes": 662
+    },
+    "runs/不缩放点积/dev_predictions.jsonl": {
+      "local_sha256": "8f795bfc105f4b7c5c902c2778403f56261c018fd9c1a296add263741d167e54",
+      "remote_sha256": "8f795bfc105f4b7c5c902c2778403f56261c018fd9c1a296add263741d167e54",
+      "bytes": 1305611
+    },
+    "runs/不缩放点积/env.json": {
+      "local_sha256": "a426221a6b02c98c115a4eacbfd3ad99918c21dc79117426a87e8d42b1b7657d",
+      "remote_sha256": "a426221a6b02c98c115a4eacbfd3ad99918c21dc79117426a87e8d42b1b7657d",
+      "bytes": 1016
+    },
+    "runs/不缩放点积/source/corpus.py": {
+      "local_sha256": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+      "remote_sha256": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+      "bytes": 7798
+    },
+    "runs/不缩放点积/source/network.py": {
+      "local_sha256": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+      "remote_sha256": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+      "bytes": 9993
+    },
+    "runs/不缩放点积/source/nmt_experiment.py": {
+      "local_sha256": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+      "remote_sha256": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+      "bytes": 16248
+    },
+    "runs/不缩放点积/source/scoring.py": {
+      "local_sha256": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+      "remote_sha256": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+      "bytes": 1173
+    },
+    "runs/不缩放点积/timing.json": {
+      "local_sha256": "12885f739e9c228355e423ef2509bd8b3c69393e2400b26064f58017a634c0f0",
+      "remote_sha256": "12885f739e9c228355e423ef2509bd8b3c69393e2400b26064f58017a634c0f0",
+      "bytes": 482
+    },
+    "runs/不缩放点积/tokenizer.json": {
+      "local_sha256": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+      "remote_sha256": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+      "bytes": 705
+    },
+    "runs/不缩放点积/train.jsonl": {
+      "local_sha256": "cba338558f0470a58181a8bd4d9b120193f83432b9d12507477950b5899e7360",
+      "remote_sha256": "cba338558f0470a58181a8bd4d9b120193f83432b9d12507477950b5899e7360",
+      "bytes": 715904
+    },
+    "runs/不缩放点积/train.log": {
+      "local_sha256": "d8d918762361b958be336172eb002a25c296d572fd0386cd1f8bd1102b82801f",
+      "remote_sha256": "d8d918762361b958be336172eb002a25c296d572fd0386cd1f8bd1102b82801f",
+      "bytes": 13168
+    },
+    "runs/不缩放点积/vocab.json": {
+      "local_sha256": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "remote_sha256": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "bytes": 86089
+    },
+    "runs/可学习位置/audit.json": {
+      "local_sha256": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+      "remote_sha256": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+      "bytes": 3012
+    },
+    "runs/可学习位置/best.pt": {
+      "local_sha256": "51b35eceffc58ae08b557b5e762afc39ef285136e6703048e7f8a0f84e874c52",
+      "remote_sha256": "51b35eceffc58ae08b557b5e762afc39ef285136e6703048e7f8a0f84e874c52",
+      "bytes": 21640094
+    },
+    "runs/可学习位置/command.txt": {
+      "local_sha256": "4a6e36405ca258302cd2e1772c7ef610edd07fcf339c0516fb9a33babc1a93ca",
+      "remote_sha256": "4a6e36405ca258302cd2e1772c7ef610edd07fcf339c0516fb9a33babc1a93ca",
+      "bytes": 59
+    },
+    "runs/可学习位置/config.json": {
+      "local_sha256": "91f694a62a2a51e8f47c950779f57bbe4e5979d07e16a238add51fde92f91fcb",
+      "remote_sha256": "91f694a62a2a51e8f47c950779f57bbe4e5979d07e16a238add51fde92f91fcb",
+      "bytes": 1236
+    },
+    "runs/可学习位置/dev_history.json": {
+      "local_sha256": "e61a6ed449c2889ee2ea65cc4ea4c6079771f9c4cbb10eddf6e274febbde96f1",
+      "remote_sha256": "e61a6ed449c2889ee2ea65cc4ea4c6079771f9c4cbb10eddf6e274febbde96f1",
+      "bytes": 19437
+    },
+    "runs/可学习位置/dev_metrics.json": {
+      "local_sha256": "9c02ffaada9530e7db058d6fc331f0154dc8a2b40799076c71c98927a1d653c8",
+      "remote_sha256": "9c02ffaada9530e7db058d6fc331f0154dc8a2b40799076c71c98927a1d653c8",
+      "bytes": 660
+    },
+    "runs/可学习位置/dev_predictions.jsonl": {
+      "local_sha256": "dbf4d61ce66c10efbe2fb40ae0126bc736d72ea48585908f7fccf11d7969447f",
+      "remote_sha256": "dbf4d61ce66c10efbe2fb40ae0126bc736d72ea48585908f7fccf11d7969447f",
+      "bytes": 1328483
+    },
+    "runs/可学习位置/env.json": {
+      "local_sha256": "17173f33c42527a4da95b05f6650b82cf538bdda0532503815eca7b8387b1c51",
+      "remote_sha256": "17173f33c42527a4da95b05f6650b82cf538bdda0532503815eca7b8387b1c51",
+      "bytes": 1016
+    },
+    "runs/可学习位置/source/corpus.py": {
+      "local_sha256": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+      "remote_sha256": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+      "bytes": 7798
+    },
+    "runs/可学习位置/source/network.py": {
+      "local_sha256": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+      "remote_sha256": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+      "bytes": 9993
+    },
+    "runs/可学习位置/source/nmt_experiment.py": {
+      "local_sha256": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+      "remote_sha256": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+      "bytes": 16248
+    },
+    "runs/可学习位置/source/scoring.py": {
+      "local_sha256": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+      "remote_sha256": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+      "bytes": 1173
+    },
+    "runs/可学习位置/timing.json": {
+      "local_sha256": "1ec510cf7fff64334c6900e5f5f54a6d24000dfee024a51155de47da4788a165",
+      "remote_sha256": "1ec510cf7fff64334c6900e5f5f54a6d24000dfee024a51155de47da4788a165",
+      "bytes": 482
+    },
+    "runs/可学习位置/tokenizer.json": {
+      "local_sha256": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+      "remote_sha256": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+      "bytes": 705
+    },
+    "runs/可学习位置/train.jsonl": {
+      "local_sha256": "3126a5ec4fb95af3219332228fa375ee3fa9bbb130bfadcc638b168a647a24c8",
+      "remote_sha256": "3126a5ec4fb95af3219332228fa375ee3fa9bbb130bfadcc638b168a647a24c8",
+      "bytes": 717022
+    },
+    "runs/可学习位置/train.log": {
+      "local_sha256": "5393bcc1590ef876e40618b55209ec1d3819ffb4104bd30faadd3a1e554633e9",
+      "remote_sha256": "5393bcc1590ef876e40618b55209ec1d3819ffb4104bd30faadd3a1e554633e9",
+      "bytes": 13195
+    },
+    "runs/可学习位置/vocab.json": {
+      "local_sha256": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "remote_sha256": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "bytes": 86089
+    },
+    "runs/等宽单头/audit.json": {
+      "local_sha256": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+      "remote_sha256": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+      "bytes": 3012
+    },
+    "runs/等宽单头/best.pt": {
+      "local_sha256": "b8c925ee388a94745e0ce3009520cef8802c586e60548e01e6683d02474b8322",
+      "remote_sha256": "b8c925ee388a94745e0ce3009520cef8802c586e60548e01e6683d02474b8322",
+      "bytes": 21508705
+    },
+    "runs/等宽单头/command.txt": {
+      "local_sha256": "871de1818d5967bbee0d6d05fee1295ab74e3a0990b0a9125962913a43e23e04",
+      "remote_sha256": "871de1818d5967bbee0d6d05fee1295ab74e3a0990b0a9125962913a43e23e04",
+      "bytes": 56
+    },
+    "runs/等宽单头/config.json": {
+      "local_sha256": "8fc795ea674fa7eae7408441ae05680cdcd8e66b590518a21e826758d084fa59",
+      "remote_sha256": "8fc795ea674fa7eae7408441ae05680cdcd8e66b590518a21e826758d084fa59",
+      "bytes": 1210
+    },
+    "runs/等宽单头/dev_history.json": {
+      "local_sha256": "41f2a9dfa37d7313537600eb5ca9f3947d01de5017213fbab85aff052e209f57",
+      "remote_sha256": "41f2a9dfa37d7313537600eb5ca9f3947d01de5017213fbab85aff052e209f57",
+      "bytes": 19425
+    },
+    "runs/等宽单头/dev_metrics.json": {
+      "local_sha256": "fbb3a4d1b7f65c60aea7156d943dcca246dd3ab342a00e3e8304e0760ddbf3d1",
+      "remote_sha256": "fbb3a4d1b7f65c60aea7156d943dcca246dd3ab342a00e3e8304e0760ddbf3d1",
+      "bytes": 661
+    },
+    "runs/等宽单头/dev_predictions.jsonl": {
+      "local_sha256": "b9328fa0bdd8ea8ee5d9c92f6dd4917b889d6151c58d00f8b6b03a113228af83",
+      "remote_sha256": "b9328fa0bdd8ea8ee5d9c92f6dd4917b889d6151c58d00f8b6b03a113228af83",
+      "bytes": 1324899
+    },
+    "runs/等宽单头/env.json": {
+      "local_sha256": "e74e08974bb96ea6cde7f7adf0e500483e908e3276428c66d4ef8db2b3295c1d",
+      "remote_sha256": "e74e08974bb96ea6cde7f7adf0e500483e908e3276428c66d4ef8db2b3295c1d",
+      "bytes": 1013
+    },
+    "runs/等宽单头/source/corpus.py": {
+      "local_sha256": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+      "remote_sha256": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+      "bytes": 7798
+    },
+    "runs/等宽单头/source/network.py": {
+      "local_sha256": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+      "remote_sha256": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+      "bytes": 9993
+    },
+    "runs/等宽单头/source/nmt_experiment.py": {
+      "local_sha256": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+      "remote_sha256": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+      "bytes": 16248
+    },
+    "runs/等宽单头/source/scoring.py": {
+      "local_sha256": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+      "remote_sha256": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+      "bytes": 1173
+    },
+    "runs/等宽单头/timing.json": {
+      "local_sha256": "1cf882bc2a93a7a3dda8890f1a05aaaed60c89078ae02523fb05a5096f37ef0a",
+      "remote_sha256": "1cf882bc2a93a7a3dda8890f1a05aaaed60c89078ae02523fb05a5096f37ef0a",
+      "bytes": 476
+    },
+    "runs/等宽单头/tokenizer.json": {
+      "local_sha256": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+      "remote_sha256": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+      "bytes": 705
+    },
+    "runs/等宽单头/train.jsonl": {
+      "local_sha256": "15f13919db35460ee4ce08b6c51c585323d63343135aa1e4ad89784751ff90ea",
+      "remote_sha256": "15f13919db35460ee4ce08b6c51c585323d63343135aa1e4ad89784751ff90ea",
+      "bytes": 716831
+    },
+    "runs/等宽单头/train.log": {
+      "local_sha256": "a1eec3e0289a2d8e2848ce128328d9fc7bf7c0f79be6aa04d3718d8e3673620c",
+      "remote_sha256": "a1eec3e0289a2d8e2848ce128328d9fc7bf7c0f79be6aa04d3718d8e3673620c",
+      "bytes": 12833
+    },
+    "runs/等宽单头/vocab.json": {
+      "local_sha256": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "remote_sha256": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "bytes": 86089
+    }
+  },
+  "method": "three early training backups plus dev_logs.tar.gz, checked against final remote.sha256",
+  "early_archives": {
+    "等宽单头": "3d5effc7e4d65497eb94e2f7000c4f0b0fe58b96b12b8ea7d30819b3c48cd10d",
+    "不缩放点积": "b1d4d39a85f87a1be7a3ed72c40a6a293cab9e5c97444ea77226ccd39342e137",
+    "可学习位置": "364f7314221320274579e349f028ff97f8c955d07dd0327220f86b7e6fa13626"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "parameters": 5370368,
+  "embeddings": 1683968,
+  "encoder": 1579520,
+  "decoder": 2106880,
+  "causal_max_abs": 0.0,
+  "step_max_abs": 2.086162567138672e-06,
+  "beam_attention_max_abs": 1.341104507446289e-07,
+  "loss_max_abs": 9.5367431640625e-07,
+  "source_swap_max_abs_with_position": 0.24266257882118225,
+  "source_swap_max_abs_without_position": 2.1457672119140625e-06,
+  "identical_initialization": true,
+  "all_fp32": true,
+  "utc": "2026-12-27T18:31:31.650+00:00",
+  "note": "Unit test on two synthetic arrays, no training, no Tatoeba decoding.",
+  "torch": "2.16.0+cpu",
+  "training_steps": 0,
+  "data_decoded": 0,
+  "batches_per_epoch": 200,
+  "control_perfect": {
+    "bleu": 100.00000000000004,
+    "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+    "sentences": 2,
+    "distinct_references": 3,
+    "counts": [
+      10,
+      8,
+      6,
+      4
+    ],
+    "totals": [
+      10,
+      8,
+      6,
+      4
+    ],
+    "precisions": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "brevity_penalty": 1.0,
+    "hyp_chars": 10,
+    "effective_ref_chars": 10
+  },
+  "control_no_match": {
+    "bleu": 0.0,
+    "signature": "nrefs:1|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+    "sentences": 1,
+    "distinct_references": 1,
+    "counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "totals": [
+      5,
+      4,
+      3,
+      2
+    ],
+    "precisions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "brevity_penalty": 1.0,
+    "hyp_chars": 5,
+    "effective_ref_chars": 5
+  },
+  "seconds": 32.32505870005116,
+  "sha256": {
+    "network.py": "0ba6489d15d231dfb43754e0bc9952b5e3b30efbb026fa26092afe3bc266de0f",
+    "scoring.py": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+    "corpus.py": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+    "nmt_experiment.py": "285fa28bcca9796bc2e8ffe88e598339b43afdd39fb19b69ad331384d6173aee",
+    "local_check.py": "5735f93ae9ff5ff4207169f171dcf19a76c644d2c9e7ca0fa2b5563831f90c6b"
+  }
+}

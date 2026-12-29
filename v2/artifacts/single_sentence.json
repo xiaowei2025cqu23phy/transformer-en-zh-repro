@@ -1,0 +1,11 @@
+{
+  "input": "Is your dog at school today?",
+  "output": "你今天在学校吗？",
+  "device": "Ascend910B3",
+  "source": "new CLI check outside the training, dev and test sets",
+  "command": "python -B translate.py \"Is your dog at school today?\"",
+  "metrics_affected": false,
+  "log_sha256": "4b0cee12ba3b189e31a3fc55208080622329f756b17d9a9e52b85f36776cdc07",
+  "script_sha256": "daba71f104dc778a8ebfcf82a9cf6c9dbe88a15d3f88b3bf01491d1c9897031f",
+  "weight_sha256": "038dd58222466d0a0fd153f87417b331d05f564a5781c02722c3effeec335f2e"
+}

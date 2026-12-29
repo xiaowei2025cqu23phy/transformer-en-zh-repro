@@ -1,0 +1,30 @@
+{
+  "start_utc": "2026-12-27T19:46:10.943+00:00",
+  "python": "3.11.4 (main, Mar  9 2026, 01:22:03) [GCC 9.4.0]",
+  "platform": "Linux-5.10.0-182.0.0.95.r2673_211.hce2.aarch64-aarch64-with-glibc2.31",
+  "machine": "aarch64",
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post4",
+  "numpy": "2.2.6",
+  "sacrebleu": "2.5.1",
+  "device_name": "Ascend910B3",
+  "device": "npu:0",
+  "cann": "/home/developer/Ascend/cann-9.0.0",
+  "hf32_matmul": false,
+  "hf32_conv": false,
+  "dtype": "torch.float32",
+  "amp": false,
+  "command": "python -u engine.py bench CNN",
+  "cwd": "/home/developer/transformer_repro/v2/classics",
+  "scripts": {
+    "corpus.py": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+    "scoring.py": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+    "beam.py": "d1ba41806c067735e8396935ad30061f0be9ea3e3f9f15de37c424d329e081ef",
+    "engine.py": "e459b92a2b9e8d9453317d751b543236ce13bf364dbcd65b5bdcf550114ee19a",
+    "unit_checks.py": "9684bf9a17724709c83bc0aac45f9b8d3ad5d758e9efe7284bd2a42b0cf16e49",
+    "cnn.py": "ce4700e6c8b713596e3622177f0766bbe9587ba8e5c8443b11541a1037bb5fe6",
+    "run.sh": "3a8658b2cc22a9bcfc6bad4ad1dfb3b07ab91c8bb91b80e23222e4950f140f0d",
+    "plan.json": "520a1af9a970654bc2e3b76a51eba7c42804a2dfd7db9196874a3f6462760c24"
+  },
+  "model": "CNN"
+}

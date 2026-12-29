@@ -1,0 +1,1 @@
+python -u trainer.py '42/去位置编码'

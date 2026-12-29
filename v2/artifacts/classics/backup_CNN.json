@@ -1,0 +1,9 @@
+{
+  "name": "CNN",
+  "verified_utc": "2026-12-27T19:56:08.733+00:00",
+  "archive_sha256": "e905c05f7e2ba715aab90f583058fc4b31defd5d44e98221ceade17dbaeb387f",
+  "remote_sha256": "010b2156ffe2b979f94feae0a26ffcea7a0b02af81b0e56452cbfd9da4846090",
+  "local_sha256": "010b2156ffe2b979f94feae0a26ffcea7a0b02af81b0e56452cbfd9da4846090",
+  "local_path": "classics/runs/CNN/best.pt",
+  "bytes": 21473485
+}

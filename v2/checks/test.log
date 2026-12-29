@@ -1,0 +1,16 @@
+/opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/utils/_path_manager.py:66: UserWarning: Permission mismatch: The owner of /opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/lib/libop_plugin_atb.so does not match.
+  warnings.warn(f"Permission mismatch: The owner of {path} does not match.")
+2026-12-27T18:57:25.914+00:00 完整 final test 3010
+/home/developer/transformer_repro/v2/network.py:193: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at ../torch_npu/csrc/aten/common/TensorFactories.cpp:340.)
+  lengths = torch.zeros_like(raw)
+decode 256/3010 elapsed=0.766s
+decode 1024/3010 elapsed=1.402s
+decode 2048/3010 elapsed=1.939s
+decode 3010/3010 elapsed=3.599s
+FINAL 完整 {'bleu': 39.93303874078256, 'signature': 'nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1', 'sentences': 3010, 'distinct_references': 3175, 'counts': [19951, 12021, 7685, 4983], 'totals': [26864, 23854, 20844, 17837], 'precisions': [74.26667659321025, 50.39406388865599, 36.86912300901938, 27.93631216011661], 'brevity_penalty': 0.9012204665659708, 'hyp_chars': 26864, 'effective_ref_chars': 29658, 'inference_seconds': 3.5997152680065483, 'score_seconds': 0.27330531319603324, 'limit_reached': 0, 'started_utc': '2026-12-27T18:57:25.914+00:00', 'ended_utc': '2026-12-27T18:57:30.457+00:00', 'best_epoch': 26, 'lock_sha256': 'f1ec4e37892df22a56dca6a0fac12927602c59761515b11ec479c34cb45e60cc', 'checkpoint_sha256': '038dd58222466d0a0fd153f87417b331d05f564a5781c02722c3effeec335f2e', 'predictions_sha256': 'd5d610414420c9b6df2f7e9716fe06e2d01257fc172040f9364bf4390075f8ef', 'test_sha256': '74ec676457cfbe89a89c3ab5c50dd2a0835273669f6c15f08e5f5f2c3a994f81', 'wall_seconds': 4.814759677043185}
+2026-12-27T18:57:30.727+00:00 去位置编码 final test 3010
+decode 256/3010 elapsed=0.192s
+decode 1024/3010 elapsed=0.739s
+decode 2048/3010 elapsed=1.628s
+decode 3010/3010 elapsed=2.829s
+FINAL 去位置编码 {'bleu': 37.74320554980846, 'signature': 'nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1', 'sentences': 3010, 'distinct_references': 3175, 'counts': [19191, 11253, 7115, 4668], 'totals': [25613, 22603, 19593, 16585], 'precisions': [74.9267949869207, 49.78542671326815, 36.31398969019548, 28.145914983418752], 'brevity_penalty': 0.854144995055687, 'hyp_chars': 25613, 'effective_ref_chars': 29651, 'inference_seconds': 2.829687925055623, 'score_seconds': 0.27708370285108685, 'limit_reached': 0, 'started_utc': '2026-12-27T18:57:30.727+00:00', 'ended_utc': '2026-12-27T18:57:33.910+00:00', 'best_epoch': 30, 'lock_sha256': 'f1ec4e37892df22a56dca6a0fac12927602c59761515b11ec479c34cb45e60cc', 'checkpoint_sha256': 'b6326e91e0900bbbaba820ab6cb7aae6d664956232c080e991c0abe036adeae1', 'predictions_sha256': 'fdaf58b75fb72f1c6812c396f178a54740f44d59d0dd61f6e3ca28dbd1b76ac8', 'test_sha256': '74ec676457cfbe89a89c3ab5c50dd2a0835273669f6c15f08e5f5f2c3a994f81', 'wall_seconds': 3.449569173855707}

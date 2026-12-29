@@ -1,0 +1,10 @@
+{
+  "job": "7/完整",
+  "verified_utc": "2026-12-27T20:51:32.433+00:00",
+  "archive_sha256": "5e20a764363c63c89304a8402f654d073c04b2d74a797464cfa4f6d3ef9b327d",
+  "manifest_sha256": "1b3871eaf94d714838dae4eaddf19c5f5b7d7b74ede4b3c395bbd4dfa4a7eede",
+  "files": 23,
+  "local_sha256": "f9fc362108c37bc6e75dda3f8a33f1631cc52394e2f4bc0679dcba65aeb46de9",
+  "remote_sha256": "f9fc362108c37bc6e75dda3f8a33f1631cc52394e2f4bc0679dcba65aeb46de9",
+  "bytes": 21508897
+}

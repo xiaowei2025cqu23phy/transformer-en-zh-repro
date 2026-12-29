@@ -1,0 +1,10 @@
+{
+  "job": "2026/CNN",
+  "verified_utc": "2026-12-27T20:51:16.864+00:00",
+  "archive_sha256": "c02da5d35e3c1efdea01c182a9333fd9654885dd985a9cd5a56221e3b97edb6d",
+  "manifest_sha256": "8e73b3e5ccf5005f0da3293b5b04f856a6e784ae51ae20b5e114ce44e59d41cb",
+  "files": 23,
+  "local_sha256": "5febf04de868a1fee3ecce4c0c93f855aa50bd4c11df0134d7b902c984b791b2",
+  "remote_sha256": "5febf04de868a1fee3ecce4c0c93f855aa50bd4c11df0134d7b902c984b791b2",
+  "bytes": 21473549
+}

@@ -1,0 +1,10 @@
+{
+  "job": "7/去位置编码",
+  "verified_utc": "2026-12-28T03:43:38.096+00:00",
+  "archive_sha256": "55586e1b269876805da6fe9a63f4bd3e743a7e45652e7ee85f8ace5a8065c16d",
+  "manifest_sha256": "bb2340ea84ee784385976ab2dcd8df2531aa8dc94673b1fd9c5f778241c92a1f",
+  "files": 23,
+  "local_sha256": "ed968c5a49cfaca0efaf4fb7a5887c9fa99e42d873e17c1ee0bec6e57c64309a",
+  "remote_sha256": "ed968c5a49cfaca0efaf4fb7a5887c9fa99e42d873e17c1ee0bec6e57c64309a",
+  "bytes": 21508897
+}

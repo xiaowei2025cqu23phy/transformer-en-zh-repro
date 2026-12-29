@@ -1,0 +1,190 @@
+[
+  {
+    "id": 409,
+    "en": "Where is your dog?",
+    "key": "where is your dog ?",
+    "lines": [
+      3778,
+      3779
+    ],
+    "refs": [
+      "你的狗在哪儿？",
+      "你的狗在哪里？"
+    ],
+    "originals": [
+      "你的狗在哪儿？",
+      "你的狗在哪里？"
+    ],
+    "prediction": "你的狗在哪？",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #461908 (regisb) & #462030 (fucongcong)",
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #461908 (regisb) & #3627962 (suitchic)"
+    ],
+    "source_unk": 0,
+    "no_position": "你的狗在哪里？"
+  },
+  {
+    "id": 1,
+    "en": "I don't remember much about that woman.",
+    "key": "i don ' t remember much about that woman .",
+    "lines": [
+      25992
+    ],
+    "refs": [
+      "我对那位女士印象不深。"
+    ],
+    "originals": [
+      "我对那位女士印象不深。"
+    ],
+    "prediction": "我不记得那个女人。",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #6546401 (OsoHombre) & #8975244 (WilsonWong)"
+    ],
+    "source_unk": 0,
+    "no_position": "我不记得那个女人。"
+  },
+  {
+    "id": 126,
+    "en": "Did you eat at home before you came here?",
+    "key": "did you eat at home before you came here ?",
+    "lines": [
+      26997
+    ],
+    "refs": [
+      "你来之前在家里吃饭了吗？"
+    ],
+    "originals": [
+      "你來之前在家裡吃飯了嗎？"
+    ],
+    "prediction": "你在这里吃前面吗？",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #2772570 (CK) & #6624740 (verdastelo9604)"
+    ],
+    "source_unk": 0,
+    "no_position": "你在这里吃饭前面吗？"
+  },
+  {
+    "id": 251,
+    "en": "I am here on business.",
+    "key": "i am here on business .",
+    "lines": [
+      6749
+    ],
+    "refs": [
+      "我在这里出差。"
+    ],
+    "originals": [
+      "我在這裡出差。"
+    ],
+    "prediction": "我在这里出差。",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #61602 (CK) & #918012 (Martha)"
+    ],
+    "source_unk": 0,
+    "no_position": "我在这里出差。"
+  },
+  {
+    "id": 376,
+    "en": "Do you know how to use this camera?",
+    "key": "do you know how to use this camera ?",
+    "lines": [
+      22599
+    ],
+    "refs": [
+      "你会用这台相机吗？"
+    ],
+    "originals": [
+      "你会用这台相机吗？"
+    ],
+    "prediction": "你知道如何使用这台相机吗？",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #70104 (CK) & #2029354 (ydcok)"
+    ],
+    "source_unk": 0,
+    "no_position": "你知道如何使用这台相机吗？"
+  },
+  {
+    "id": 501,
+    "en": "Wooden furniture is heavy.",
+    "key": "wooden furniture is heavy .",
+    "lines": [
+      12015
+    ],
+    "refs": [
+      "木质家具沉甸甸的。"
+    ],
+    "originals": [
+      "木质家具沉甸甸的。"
+    ],
+    "prediction": "木质房子很重。",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #11272591 (Aphima) & #9991942 (GlossaMatik)"
+    ],
+    "source_unk": 0,
+    "no_position": "木头很重。"
+  },
+  {
+    "id": 626,
+    "en": "Please come.",
+    "key": "please come .",
+    "lines": [
+      624,
+      625
+    ],
+    "refs": [
+      "请来吧。",
+      "欢迎光临。"
+    ],
+    "originals": [
+      "请来吧。",
+      "歡迎光臨。"
+    ],
+    "prediction": "请来。",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #324997 (CK) & #5102210 (mirrorvan)",
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #324997 (CK) & #13112084 (LeviHighway)"
+    ],
+    "source_unk": 0,
+    "no_position": "请来。"
+  },
+  {
+    "id": 751,
+    "en": "We're worried.",
+    "key": "we ' re worried .",
+    "lines": [
+      1293
+    ],
+    "refs": [
+      "我们很担心。"
+    ],
+    "originals": [
+      "我们很担心。"
+    ],
+    "prediction": "我们担心。",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #2203589 (CK) & #7704613 (leafjensen)"
+    ],
+    "source_unk": 0,
+    "no_position": "我们担心。"
+  },
+  {
+    "id": 876,
+    "en": "How much does this fountain pen cost?",
+    "key": "how much does this fountain pen cost ?",
+    "lines": [
+      24653
+    ],
+    "refs": [
+      "这支钢笔多少钱？"
+    ],
+    "originals": [
+      "這支鋼筆多少錢？"
+    ],
+    "prediction": "这支钢笔多少钱？",
+    "attributions": [
+      "CC-BY 2.0 (France) Attribution: tatoeba.org #13186331 (araneo) & #9054767 (xjjAstrus)"
+    ],
+    "source_unk": 0,
+    "no_position": "这支钢笔要多少钱？"
+  }
+]

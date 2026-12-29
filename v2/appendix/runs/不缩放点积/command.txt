@@ -1,0 +1,1 @@
+python -u nmt_experiment.py train --name '不缩放点积'

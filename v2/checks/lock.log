@@ -1,0 +1,100 @@
+/opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/utils/_path_manager.py:66: UserWarning: Permission mismatch: The owner of /opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/lib/libop_plugin_atb.so does not match.
+  warnings.warn(f"Permission mismatch: The owner of {path} does not match.")
+{
+  "command": "python -u final_eval.py lock",
+  "selection": "highest unrounded dev corpus BLEU, earliest tie",
+  "scripts": {
+    "corpus.py": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+    "network.py": "0ba6489d15d231dfb43754e0bc9952b5e3b30efbb026fa26092afe3bc266de0f",
+    "scoring.py": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+    "nmt_experiment.py": "285fa28bcca9796bc2e8ffe88e598339b43afdd39fb19b69ad331384d6173aee"
+  },
+  "evaluation_script": "b00230cc77f641d5e6808f98fd2959067d14cf3e48a6a8c33f7d6f37c004419e",
+  "params": {
+    "seed": 2026,
+    "encoder_layers": 2,
+    "decoder_layers": 2,
+    "d_model": 256,
+    "heads": 4,
+    "ffn": 1024,
+    "dropout": 0.1,
+    "norm": "Post-LN",
+    "activation": "ReLU",
+    "target_weights_tied": true,
+    "pretrained": false,
+    "batch": 128,
+    "adam_betas": [
+      0.9,
+      0.98
+    ],
+    "adam_eps": 1e-09,
+    "peak_lr": 0.0012,
+    "warmup_steps": 600,
+    "lr_schedule": "peak * min(step / warmup, sqrt(warmup / step))",
+    "clip_norm": 1.0,
+    "label_smoothing": 0.1,
+    "min_epochs": 18,
+    "max_epochs": 30,
+    "patience": 6,
+    "selection": "highest unrounded dev corpus BLEU, earliest tie",
+    "precision": "float32",
+    "device": "npu:0",
+    "decode_batch": 256,
+    "beam": 4,
+    "length_penalty": 0.8,
+    "max_output": 48,
+    "blocked": [
+      "<pad>",
+      "<bos>",
+      "<unk>"
+    ],
+    "score": "character BLEU-4, SacreBLEU 2.5.1, tokenize none, variable references",
+    "examples": "test groups 1,126,251,376,501,626,751,876 in SHA256 order + predeclared dog demo",
+    "demo": "Where is your dog?"
+  },
+  "corpus_sha256": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f",
+  "test_sha256": "74ec676457cfbe89a89c3ab5c50dd2a0835273669f6c15f08e5f5f2c3a994f81",
+  "test_not_deployed": true,
+  "example_ids": [
+    1,
+    126,
+    251,
+    376,
+    501,
+    626,
+    751,
+    876
+  ],
+  "example_rule": "test groups 1,126,251,376,501,626,751,876 in SHA256 order + predeclared dog demo",
+  "attention": "Where is your dog?",
+  "cross_attention": "final decoder layer, arithmetic mean of 4 heads at emission, beam ancestry tracked",
+  "models": {
+    "完整": {
+      "epoch": 26,
+      "step": 5200,
+      "lr": 0.00040761973229205443,
+      "dev_bleu": 39.0044492338973,
+      "best_sha256": "038dd58222466d0a0fd153f87417b331d05f564a5781c02722c3effeec335f2e",
+      "bytes": 21508705,
+      "dev_history_sha256": "ed495a42c3a3a9e120e427cb6f36d4067ef28e90417aebdf2e40eeb5dbc5635d",
+      "config_sha256": "3c1ea7f7906583c631084dc50533a239694fc34973aaab26dc2967f35a196275",
+      "vocab_sha256": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "initial_sha256": "917a1518e96c148b5b03d7b2acbfbca54b4766fda1667bc3a5c74e0338ef8a5a"
+    },
+    "去位置编码": {
+      "epoch": 30,
+      "step": 6000,
+      "lr": 0.0003794733192202055,
+      "dev_bleu": 36.98997183732557,
+      "best_sha256": "b6326e91e0900bbbaba820ab6cb7aae6d664956232c080e991c0abe036adeae1",
+      "bytes": 21508705,
+      "dev_history_sha256": "6bffddc940c7cda9c56cfc6fcdbd18235626e4827247429588a3e4658fe6243f",
+      "config_sha256": "60b58540db0750c2ffacbc8c5760cc3385455bfcf59b23ba3a2115979dabdb53",
+      "vocab_sha256": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "initial_sha256": "917a1518e96c148b5b03d7b2acbfbca54b4766fda1667bc3a5c74e0338ef8a5a"
+    }
+  },
+  "matched_order_epochs": 30,
+  "locked_utc": "2026-12-27T18:56:37.129+00:00"
+}
+LOCK_SHA256 f1ec4e37892df22a56dca6a0fac12927602c59761515b11ec479c34cb45e60cc

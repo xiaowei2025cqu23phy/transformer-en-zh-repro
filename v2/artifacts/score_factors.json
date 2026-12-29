@@ -1,0 +1,32 @@
+{
+  "models": {
+    "完整": {
+      "mean_chars": 8.924916943521595,
+      "chars": 26864,
+      "reference_chars": 29658,
+      "bp": 0.9012204665659708,
+      "geometric_mean_pct": 44.30995546843742,
+      "bleu": 39.93303874078256,
+      "sentences": 3010,
+      "source_unknown": 452
+    },
+    "去位置编码": {
+      "mean_chars": 8.509302325581395,
+      "chars": 25613,
+      "reference_chars": 29651,
+      "bp": 0.854144995055687,
+      "geometric_mean_pct": 44.18828860239092,
+      "bleu": 37.74320554980846,
+      "sentences": 3010,
+      "source_unknown": 452
+    }
+  },
+  "identical_translations": 776,
+  "different_translations": 2234,
+  "equal_bag_distinct_order_in_test": 0,
+  "char_difference_per_sentence": 0.41561461794020005,
+  "length_factor_points_symmetric": 2.083048283733211,
+  "overlap_factor_points_symmetric": 0.10678490724089026,
+  "definition": "BLEU = G * BP. Difference = mean(G) * delta(BP) + mean(BP) * delta(G). Descriptive, no causal attribution.",
+  "train_token_count_furniture": 11
+}

@@ -1,0 +1,10 @@
+{
+  "job": "7/前馈减半",
+  "verified_utc": "2026-12-27T21:47:26.880+00:00",
+  "archive_sha256": "a044405d1f5e90c4175ca25a64c62fc1a9b1dcda74026ca26c7324c58430c3b3",
+  "manifest_sha256": "ef421f30558c272f85903e6e8bd89514045e57d4a5dfdc709f6c63ed2c0b7c81",
+  "files": 23,
+  "local_sha256": "4a81b1f2e4361e83c14041cd34faefdf2aa12732703da37c23bd1859112c87f0",
+  "remote_sha256": "4a81b1f2e4361e83c14041cd34faefdf2aa12732703da37c23bd1859112c87f0",
+  "bytes": 17306401
+}

@@ -1,0 +1,126 @@
+{
+  "完整": {
+    "dev": {
+      "stored": 39.0044492338973,
+      "sacrebleu": 39.004449233897276,
+      "independent": 39.00444923389728,
+      "absolute_error": 1.4210854715202004e-14,
+      "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+      "sentence_count": 3078,
+      "matches": [
+        19968,
+        11873,
+        7511,
+        4832
+      ],
+      "totals": [
+        27237,
+        24159,
+        21081,
+        18006
+      ],
+      "reference_characters": 29945,
+      "hyp_chars": 27237,
+      "bp": 0.9053591363808109,
+      "limit_reached": 0
+    },
+    "test": {
+      "stored": 39.93303874078256,
+      "sacrebleu": 39.93303874078256,
+      "independent": 39.93303874078256,
+      "absolute_error": 0.0,
+      "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+      "sentence_count": 3010,
+      "matches": [
+        19951,
+        12021,
+        7685,
+        4983
+      ],
+      "totals": [
+        26864,
+        23854,
+        20844,
+        17837
+      ],
+      "reference_characters": 29658,
+      "hyp_chars": 26864,
+      "bp": 0.9012204665659708,
+      "limit_reached": 0
+    }
+  },
+  "去位置编码": {
+    "dev": {
+      "stored": 36.98997183732557,
+      "sacrebleu": 36.989971837325555,
+      "independent": 36.98997183732557,
+      "absolute_error": 0.0,
+      "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+      "sentence_count": 3078,
+      "matches": [
+        19267,
+        11215,
+        7006,
+        4494
+      ],
+      "totals": [
+        25989,
+        22911,
+        19833,
+        16757
+      ],
+      "reference_characters": 29938,
+      "hyp_chars": 25989,
+      "bp": 0.8590321749110532,
+      "limit_reached": 0
+    },
+    "test": {
+      "stored": 37.74320554980846,
+      "sacrebleu": 37.74320554980846,
+      "independent": 37.743205549808465,
+      "absolute_error": 7.105427357601002e-15,
+      "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+      "sentence_count": 3010,
+      "matches": [
+        19191,
+        11253,
+        7115,
+        4668
+      ],
+      "totals": [
+        25613,
+        22603,
+        19593,
+        16585
+      ],
+      "reference_characters": 29651,
+      "hyp_chars": 25613,
+      "bp": 0.854144995055687,
+      "limit_reached": 0
+    }
+  },
+  "untrained_dev": {
+    "stored": 0.0005109147652244238,
+    "sacrebleu": 0.0005109147652244233,
+    "independent": 0.0005109147652244235,
+    "absolute_error": 2.168404344971009e-19,
+    "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+    "sentence_count": 3078,
+    "matches": [
+      18,
+      0,
+      0,
+      0
+    ],
+    "totals": [
+      147190,
+      144115,
+      141040,
+      137965
+    ],
+    "reference_characters": 30082,
+    "hyp_chars": 147190,
+    "bp": 1.0,
+    "limit_reached": 3048
+  }
+}

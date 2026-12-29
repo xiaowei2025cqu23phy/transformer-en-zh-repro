@@ -1,0 +1,102 @@
+{
+  "GRU": {
+    "dev": {
+      "stored": 40.54867063124128,
+      "sacrebleu": 40.54867063124128,
+      "independent": 40.54867063124127,
+      "absolute_error": 7.105427357601002e-15,
+      "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+      "sentence_count": 3078,
+      "matches": [
+        20422,
+        12256,
+        7874,
+        5172
+      ],
+      "totals": [
+        27913,
+        24835,
+        21757,
+        18681
+      ],
+      "reference_characters": 29946,
+      "hyp_chars": 27913,
+      "bp": 0.9297556709306213,
+      "limit_reached": 0
+    },
+    "test": {
+      "stored": 41.29824554249106,
+      "sacrebleu": 41.29824554249108,
+      "independent": 41.298245542491074,
+      "absolute_error": 1.4210854715202004e-14,
+      "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+      "sentence_count": 3010,
+      "matches": [
+        20226,
+        12224,
+        8003,
+        5396
+      ],
+      "totals": [
+        27598,
+        24588,
+        21578,
+        18570
+      ],
+      "reference_characters": 29668,
+      "hyp_chars": 27598,
+      "bp": 0.9277384438926966,
+      "limit_reached": 0
+    }
+  },
+  "CNN": {
+    "dev": {
+      "stored": 40.830643643005885,
+      "sacrebleu": 40.830643643005885,
+      "independent": 40.83064364300588,
+      "absolute_error": 7.105427357601002e-15,
+      "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+      "sentence_count": 3078,
+      "matches": [
+        20213,
+        12274,
+        7957,
+        5282
+      ],
+      "totals": [
+        27773,
+        24695,
+        21617,
+        18539
+      ],
+      "reference_characters": 29933,
+      "hyp_chars": 27773,
+      "bp": 0.9251740684914368,
+      "limit_reached": 0
+    },
+    "test": {
+      "stored": 41.408820877618965,
+      "sacrebleu": 41.40882087761895,
+      "independent": 41.40882087761895,
+      "absolute_error": 1.4210854715202004e-14,
+      "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+      "sentence_count": 3010,
+      "matches": [
+        20062,
+        12237,
+        8055,
+        5435
+      ],
+      "totals": [
+        27400,
+        24390,
+        21380,
+        18373
+      ],
+      "reference_characters": 29668,
+      "hyp_chars": 27400,
+      "bp": 0.9205594254227103,
+      "limit_reached": 0
+    }
+  }
+}

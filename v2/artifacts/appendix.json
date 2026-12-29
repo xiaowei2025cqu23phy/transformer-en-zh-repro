@@ -1,0 +1,140 @@
+{
+  "plan": {
+    "created_utc": "2026-12-27T18:41:37.779+00:00",
+    "names": [
+      "等宽单头",
+      "不缩放点积",
+      "可学习位置"
+    ],
+    "epochs": 18,
+    "score": "dev only; highest BLEU of epochs 1..18",
+    "main_scope": "first 18 epochs of complete model, reused without re-training",
+    "test_data_excluded": true,
+    "scripts_and_inputs": {
+      "network.py": "2efcc496d2fcd652bf9410b12dd5945ce70548e26ab4465555a4385e03ae5466",
+      "corpus.py": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+      "scoring.py": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+      "nmt_experiment.py": "1e6eb1898ea8c7905d260c25522c777943b7431e531ca52801df71ad26442bb7",
+      "dev_only.sh": "d02737039c0864ccf28596396fa6d81806a4b4191c008296705ce95468c846f0",
+      "data/train.jsonl": "6b230269841558a273b3d82b01eda8f395ff2aa9cabaeebf5955159e683293b3",
+      "data/val.jsonl": "753b455e86ae02de88ab0a9992f951254a85319cc85b7e2e5d39a562e7b9ab09",
+      "data/vocab.json": "d157b6693d1ba0c631f30122da7519435839b70cbed79a8ccfcb65e70247d78d",
+      "data/tokenizer.json": "826f9cb51c63d0b97f13cf57d2c32917e77a9d8605a84cb27d543df40174da2b",
+      "data/audit.json": "a6ca11d357806af8752a34bc5f26a15147276d6dcf406f203b936cad69165c0f"
+    },
+    "changes": [
+      "256-wide single head instead of four 64-wide heads, still scaled",
+      "four heads, raw QK scores, no division by sqrt(64)",
+      "same shared sinusoid table as initialization, trainable instead of fixed"
+    ]
+  },
+  "models": {
+    "完整": {
+      "epoch": 16,
+      "dev_bleu": 37.03851343114624,
+      "parameters": 5370368,
+      "train_seconds": 319.5687046300154
+    },
+    "等宽单头": {
+      "epoch": 16,
+      "dev_bleu": 36.03896750489284,
+      "delta_vs_full": -0.9995459262534041,
+      "train_seconds": 305.3010046300478,
+      "parameters": 5370368,
+      "checkpoint_sha256": "b8c925ee388a94745e0ce3009520cef8802c586e60548e01e6683d02474b8322",
+      "bytes": 21508705,
+      "scoring": {
+        "stored": 36.03896750489284,
+        "sacrebleu": 36.03896750489284,
+        "independent": 36.03896750489283,
+        "absolute_error": 7.105427357601002e-15,
+        "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+        "sentence_count": 3078,
+        "matches": [
+          19357,
+          11206,
+          6814,
+          4181
+        ],
+        "totals": [
+          26534,
+          23456,
+          20378,
+          17306
+        ],
+        "reference_characters": 29932,
+        "hyp_chars": 26534,
+        "bp": 0.8797987340349432,
+        "limit_reached": 0
+      }
+    },
+    "不缩放点积": {
+      "epoch": 18,
+      "dev_bleu": 24.130797199194443,
+      "delta_vs_full": -12.907716231951799,
+      "train_seconds": 322.69726678263396,
+      "parameters": 5370368,
+      "checkpoint_sha256": "d1767c3397773d02f92304812c024d8fdb270b4fb5adbe440248b87709a0a4f1",
+      "bytes": 21508705,
+      "scoring": {
+        "stored": 24.130797199194443,
+        "sacrebleu": 24.130797199194433,
+        "independent": 24.130797199194436,
+        "absolute_error": 7.105427357601002e-15,
+        "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+        "sentence_count": 3078,
+        "matches": [
+          15703,
+          7855,
+          4244,
+          2300
+        ],
+        "totals": [
+          23603,
+          20525,
+          17447,
+          14371
+        ],
+        "reference_characters": 29933,
+        "hyp_chars": 23603,
+        "bp": 0.764765332198347,
+        "limit_reached": 0
+      }
+    },
+    "可学习位置": {
+      "epoch": 16,
+      "dev_bleu": 37.20324312839459,
+      "delta_vs_full": 0.1647296972483474,
+      "train_seconds": 330.02216978906654,
+      "parameters": 5403136,
+      "checkpoint_sha256": "51b35eceffc58ae08b557b5e762afc39ef285136e6703048e7f8a0f84e874c52",
+      "bytes": 21640094,
+      "scoring": {
+        "stored": 37.20324312839459,
+        "sacrebleu": 37.20324312839459,
+        "independent": 37.20324312839458,
+        "absolute_error": 7.105427357601002e-15,
+        "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+        "sentence_count": 3078,
+        "matches": [
+          19753,
+          11510,
+          7076,
+          4411
+        ],
+        "totals": [
+          27104,
+          24026,
+          20948,
+          17871
+        ],
+        "reference_characters": 29939,
+        "hyp_chars": 27104,
+        "bp": 0.9006873297210273,
+        "limit_reached": 0
+      }
+    }
+  },
+  "verified_files": 51,
+  "test_evaluated": false
+}

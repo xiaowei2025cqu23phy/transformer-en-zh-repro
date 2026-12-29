@@ -1,0 +1,10 @@
+{
+  "job": "7/关闭随机失活",
+  "verified_utc": "2026-12-28T03:25:00.181+00:00",
+  "archive_sha256": "a518ebb39475160b207d16ca533185c3de8ec23da4a70987b10f436411af9ad3",
+  "manifest_sha256": "be9cb8f6e70947be7f4d81bc5e5be0a8c4f61dc034d0a31a331faa7264f97fa8",
+  "files": 23,
+  "local_sha256": "9ba69e1463f564dcb7556609220874d4e1db1cc5b6749e1fc615acd977a664d3",
+  "remote_sha256": "9ba69e1463f564dcb7556609220874d4e1db1cc5b6749e1fc615acd977a664d3",
+  "bytes": 21508897
+}

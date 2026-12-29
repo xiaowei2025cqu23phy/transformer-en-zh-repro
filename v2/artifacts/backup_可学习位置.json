@@ -1,0 +1,9 @@
+{
+  "time_utc": "2026-12-27T19:18:47.329+00:00",
+  "model": "可学习位置",
+  "remote_sha256": "51b35eceffc58ae08b557b5e762afc39ef285136e6703048e7f8a0f84e874c52",
+  "local_sha256": "51b35eceffc58ae08b557b5e762afc39ef285136e6703048e7f8a0f84e874c52",
+  "bytes": 21640094,
+  "archive_sha256": "364f7314221320274579e349f028ff97f8c955d07dd0327220f86b7e6fa13626",
+  "local_path": "D:\\Users\\34745\\Desktop\\transformer\\v2\\appendix\\runs\\可学习位置\\best.pt"
+}

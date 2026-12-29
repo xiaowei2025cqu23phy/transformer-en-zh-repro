@@ -1,0 +1,36 @@
+{
+  "method": "paired percentile bootstrap; identical English group draws with replacement, all references. No retraining or decoding.",
+  "draws": 2000,
+  "seed": 4207,
+  "rng": "PCG64",
+  "groups": 3010,
+  "quantiles": [
+    0.025,
+    0.975
+  ],
+  "predictions_sha256": {
+    "Transformer": "d5d610414420c9b6df2f7e9716fe06e2d01257fc172040f9364bf4390075f8ef",
+    "GRU": "a7f85db5f093992b1c7dd8b515a9bf450aab6f1eb4afcfa5057dad826bf4dba3",
+    "CNN": "e2cf575f922281ba8954c4e32445b0c67d4172d4a59cbc7a5c9d1402e7a32959"
+  },
+  "differences": {
+    "GRU - Transformer": {
+      "delta": 1.365206801708517,
+      "p025": 0.5640488288997105,
+      "p975": 2.1654615665308103,
+      "includes_zero": false
+    },
+    "CNN - Transformer": {
+      "delta": 1.4757821368363864,
+      "p025": 0.6744113704552914,
+      "p975": 2.2811661442753857,
+      "includes_zero": false
+    },
+    "GRU - CNN": {
+      "delta": -0.11057533512786932,
+      "p025": -0.8604323165339649,
+      "p975": 0.6697180290197973,
+      "includes_zero": true
+    }
+  }
+}

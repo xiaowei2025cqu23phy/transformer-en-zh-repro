@@ -1,0 +1,115 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "seconds": 0.19640069594606757,
+      "batch": 128,
+      "width": 12,
+      "loss": 8.260222434997559,
+      "grad_norm": 3.4835219383239746
+    },
+    {
+      "step": 2,
+      "seconds": 0.1088631849270314,
+      "batch": 128,
+      "width": 12,
+      "loss": 8.290502548217773,
+      "grad_norm": 3.1656930446624756
+    },
+    {
+      "step": 3,
+      "seconds": 0.11752967396751046,
+      "batch": 128,
+      "width": 12,
+      "loss": 8.234916687011719,
+      "grad_norm": 3.8216466903686523
+    },
+    {
+      "step": 4,
+      "seconds": 0.11510755005292594,
+      "batch": 128,
+      "width": 12,
+      "loss": 8.21921157836914,
+      "grad_norm": 3.8126108646392822
+    },
+    {
+      "step": 5,
+      "seconds": 0.10115727409720421,
+      "batch": 128,
+      "width": 8,
+      "loss": 8.128451347351074,
+      "grad_norm": 4.996044158935547
+    },
+    {
+      "step": 6,
+      "seconds": 0.11156542203389108,
+      "batch": 128,
+      "width": 12,
+      "loss": 8.213454246520996,
+      "grad_norm": 3.503497362136841
+    },
+    {
+      "step": 7,
+      "seconds": 0.10649116896092892,
+      "batch": 128,
+      "width": 12,
+      "loss": 8.117998123168945,
+      "grad_norm": 3.8548903465270996
+    },
+    {
+      "step": 8,
+      "seconds": 0.10748728993348777,
+      "batch": 128,
+      "width": 12,
+      "loss": 8.124180793762207,
+      "grad_norm": 3.8923275470733643
+    }
+  ],
+  "mean_after_warmup": 0.1098897298409914,
+  "median_after_warmup": 0.10952635598368943,
+  "p90_after_warmup": 0.1163186120102182,
+  "per_epoch": 200,
+  "parameters": 5169152,
+  "initial": "c8351e224f6d5e0a9f730520fb713ed895d171d216e7c70de91b2eb45c2340e7",
+  "smoke_dev": {
+    "bleu": 0.008361650483057103,
+    "signature": "nrefs:var|case:mixed|eff:no|tok:none|smooth:exp|version:2.5.1",
+    "sentences": 256,
+    "distinct_references": 267,
+    "counts": [
+      49,
+      0,
+      0,
+      0
+    ],
+    "totals": [
+      11570,
+      11314,
+      11064,
+      10814
+    ],
+    "precisions": [
+      0.42350907519446845,
+      0.0044193035177656,
+      0.002259580621836587,
+      0.0011559090068429814
+    ],
+    "brevity_penalty": 1.0,
+    "hyp_chars": 11570,
+    "effective_ref_chars": 2489,
+    "inference_seconds": 0.3086695349775255,
+    "score_seconds": 0.047108570812270045,
+    "limit_reached": 233
+  },
+  "peak_mib": 232.4443359375,
+  "end_utc": "2026-12-27T19:30:17.925+00:00",
+  "checks": {
+    "gru_output": 4.470348358154297e-07,
+    "gru_input_grad": 1.9073486328125e-06,
+    "gru_recurrent_grad": 7.748603820800781e-07,
+    "causal": 0.0,
+    "source_pad": 1.430511474609375e-06,
+    "incremental": 0.0,
+    "smoothed_loss": 0.0
+  }
+}

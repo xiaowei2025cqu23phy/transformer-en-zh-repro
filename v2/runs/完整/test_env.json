@@ -1,0 +1,25 @@
+{
+  "start_utc": "2026-12-27T18:57:25.567+00:00",
+  "python": "3.11.4 (main, Mar  9 2026, 01:22:03) [GCC 9.4.0]",
+  "platform": "Linux-5.10.0-182.0.0.95.r2673_211.hce2.aarch64-aarch64-with-glibc2.31",
+  "machine": "aarch64",
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post4",
+  "numpy": "2.2.6",
+  "sacrebleu": "2.5.1",
+  "device_name": "Ascend910B3",
+  "device": "npu:0",
+  "cann": "/home/developer/Ascend/cann-9.0.0",
+  "hf32_matmul": false,
+  "hf32_conv": false,
+  "dtype": "torch.float32",
+  "amp": false,
+  "command": "python -u final_eval.py test --lock-sha256 f1ec4e37892df22a56dca6a0fac12927602c59761515b11ec479c34cb45e60cc",
+  "cwd": "/home/developer/transformer_repro/v2",
+  "scripts": {
+    "corpus.py": "721970cd0b0881990148a71776fc4f52b6a33d0e5636d75a44dfb08fbaa9aa85",
+    "network.py": "0ba6489d15d231dfb43754e0bc9952b5e3b30efbb026fa26092afe3bc266de0f",
+    "scoring.py": "fd4d916a556bc1f848946d56c82e341a54e5ed1f9f1374221f7ac5e1d2edfc06",
+    "nmt_experiment.py": "285fa28bcca9796bc2e8ffe88e598339b43afdd39fb19b69ad331384d6173aee"
+  }
+}
